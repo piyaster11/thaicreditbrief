@@ -1,47 +1,47 @@
 {
- "updated": "2026-11-27 07:43 (Bangkok, UTC+7)",
- "company": "AOT",
- "story": "AOT shares fall a third day on 26 Nov 2026 (-2.67%, about -8.75% in three days): is the Q4 profit miss a lasting problem or a one-off cost?",
- "story_th": "หุ้น AOT ร่วงวันที่สามวันที่ 26 พ.ย. 69 (-2.67% รวมสามวันราว -8.75%): กำไรไตรมาส 4 ต่ำกว่าคาดเป็นปัญหาระยะยาวหรือแค่ต้นทุนครั้งคราว?",
+ "updated": "2026-11-30 07:37 (Bangkok, UTC+7)",
+ "company": "GULF",
+ "story": "Nvidia server-shipment halt to Thailand (FT report, 26 Nov 2026): does it threaten Thailand's data-centre build-out and data-centre-linked names such as GULF?",
+ "story_th": "Nvidia ระงับส่งเซิร์ฟเวอร์มายังไทย (รายงาน FT 26 พ.ย. 69): กระทบการลงทุนดาต้าเซ็นเตอร์ของไทยและหุ้นที่เกี่ยวข้อง เช่น GULF หรือไม่?",
  "verified": [
   {
-   "en": "Price: AOT closed at THB 54.75 on 26 Nov, down THB 1.50 (-2.67%), turnover about THB 3.29bn (2nd by value on SET); previous close 56.25 (HoonInside top-10 table). Over 24–26 Nov it fell THB 5.25, or 8.75%, from 60.00 (60.00 from the 25 Nov HoonInside page). SET fell less: -0.98% to 1,414.44.",
-   "th": "ราคา: AOT ปิด 54.75 บาท วันที่ 26 พ.ย. ลด 1.50 บาท (-2.67%) มูลค่าซื้อขายราว 3.29 พันล้านบาท (อันดับ 2 ของ SET) ปิดก่อนหน้า 56.25 บาท (ตาราง 10 อันดับของ HoonInside) ช่วง 24–26 พ.ย. ลงรวม 5.25 บาท หรือ 8.75% จาก 60.00 บาท (ราคา 60.00 จากหน้า HoonInside วันที่ 25 พ.ย.) ขณะที่ SET ลดน้อยกว่า -0.98% ที่ 1,414.44",
-   "url": "https://www.hooninside.com/news-feed/424461/view/",
-   "src": "HoonInside (SET data); Bangkok Biz News"
+   "en": "New US rule: the US Commerce Department licence requirement for specified advanced processors to Thailand, Malaysia, Singapore, Indonesia and Brazil took effect on 19 Nov 2026; US-headquartered recipients (or those with a US ultimate parent) can receive shipments under an exemption with reporting. Thailand's Commerce Ministry said on 18 Nov that chip-supply uncertainty could affect data-centre investment and that the affected US chip categories were about 0.7% of Thai chip imports (preliminary).",
+   "th": "กฎใหม่ของสหรัฐฯ: ข้อกำหนดใบอนุญาตส่งออกชิปขั้นสูงของกระทรวงพาณิชย์สหรัฐฯ ไปยังไทย มาเลเซีย สิงคโปร์ อินโดนีเซีย และบราซิล มีผลตั้งแต่ 19 พ.ย. 69 ผู้รับที่มีสำนักงานใหญ่ในสหรัฐฯ (หรือบริษัทแม่สุดท้ายอยู่ในสหรัฐฯ) ได้รับยกเว้นโดยมีเงื่อนไขการรายงาน กระทรวงพาณิชย์ไทยระบุเมื่อ 18 พ.ย. ว่าความไม่แน่นอนด้านชิปอาจกระทบการลงทุนดาต้าเซ็นเตอร์ และชิปสหรัฐฯ ในหมวดที่ถูกควบคุมคิดเป็นราว 0.7% ของการนำเข้าชิปไทย (ประเมินเบื้องต้น)",
+   "url": "https://www.nationthailand.com/business/trade/40073964",
+   "src": "The Nation Thailand (citing FT, Reuters)"
   },
   {
-   "en": "Company action: AOT's board approved an annual dividend of THB 0.81 per share, paid from 60% of profit (record date 9 Dec, XD 8 Dec, payment 4 Feb 2027), about a 1.44% yield on the 25 Nov close. HoonSmart reports investors were disappointed by Q4 profit below expectations and analysts cut earnings and target-price forecasts, while most kept Buy.",
-   "th": "การดำเนินการของบริษัท: บอร์ด AOT อนุมัติปันผลประจำปีหุ้นละ 0.81 บาท จากกำไร 60% (กำหนดรายชื่อ 9 ธ.ค. XD 8 ธ.ค. จ่าย 4 ก.พ. 70) ผลตอบแทนราว 1.44% เทียบราคาปิด 25 พ.ย. HoonSmart รายงานว่านักลงทุนผิดหวังกำไรไตรมาส 4 ต่ำกว่าคาด นักวิเคราะห์ลดประมาณการกำไรและราคาเป้าหมาย แต่ส่วนใหญ่ยังแนะนำซื้อ",
-   "url": "https://hoonsmart.com/archives/450574",
-   "src": "HoonSmart"
+   "en": "Market reaction: on 26 Nov afternoon, power, telecom and industrial-estate stocks fell: at 2:10 PM GULF -0.44% (THB 57.00), BGRIM -3.56%, WHA -5.12%, AMATA -7.57%. GULF closed 26 Nov at THB 56.50 (-1.31%) and rebounded 2.21% to THB 57.75 on 27 Nov as SET rose 1.83%.",
+   "th": "ปฏิกิริยาตลาด: บ่ายวันที่ 26 พ.ย. หุ้นไฟฟ้า โทรคมนาคม และนิคมอุตสาหกรรมปรับลง ณ 14:10 น. GULF -0.44% (57.00 บาท) BGRIM -3.56% WHA -5.12% AMATA -7.57% GULF ปิด 26 พ.ย. ที่ 56.50 บาท (-1.31%) และฟื้น 2.21% เป็น 57.75 บาท วันที่ 27 พ.ย. ขณะที่ SET เพิ่ม 1.83%",
+   "url": "https://www.kaohooninternational.com/markets/595534",
+   "src": "Kaohoon International; Thansettakij"
   },
   {
-   "en": "Management briefing as relayed by KGI: at the analyst meeting AOT said Q4 passengers and flights fell QoQ on seasonality, the US-Iran conflict and flooding; Suvarnabhumi and Phuket passengers still grew YoY while Don Mueang fell. AOT expects FY2027 passengers to grow 2% and assumes jet fuel of US$150-180/bbl for two years, and says King Power has kept paying on schedule. KGI kept Buy with a THB 71 target.",
-   "th": "แถลงของผู้บริหารตามที่ บล.เคจีไอ สรุป: ในการประชุมนักวิเคราะห์ AOT ระบุว่าผู้โดยสารและเที่ยวบินไตรมาส 4 ลดลง QoQ จากฤดูกาล ความขัดแย้งสหรัฐฯ-อิหร่าน และน้ำท่วม สุวรรณภูมิและภูเก็ตยังโต YoY แต่ดอนเมืองลดลง AOT คาดผู้โดยสารปีงบ 70 โต 2% สมมติราคา jet fuel 150-180 ดอลลาร์/บาร์เรลใน 2 ปี และ King Power ชำระตรงเวลาต่อเนื่อง KGI คงแนะนำซื้อ เป้า 71 บาท",
-   "url": "https://www.efin.finance/th/stock/news/detail/FzF1AA",
-   "src": "efin.finance (KGI Securities)"
+   "en": "Distributor view: Ingram Micro (Thailand), an authorised Nvidia distributor, dismissed concerns of AI-server supply disruption (Bangkok Post, 28 Nov). The page I opened is partly garbled, so only its headline and lead are relied on here; check the full text before quoting.",
+   "th": "มุมมองผู้จัดจำหน่าย: อินแกรม ไมโคร (ประเทศไทย) ผู้จัดจำหน่าย Nvidia ที่ได้รับอนุญาต ปฏิเสธความกังวลเรื่องการขาดแคลนเซิร์ฟเวอร์ AI (Bangkok Post 28 พ.ย.) หน้าที่เปิดดูมีข้อความบางส่วนผิดเพี้ยน จึงอ้างอิงเฉพาะหัวข้อและย่อหน้าแรก ควรอ่านฉบับเต็มก่อนอ้างอิง",
+   "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban",
+   "src": "Bangkok Post"
   }
  ],
  "unverified": [
   {
-   "en": "Claim: the miss is temporary and Q1 FY2027 (Oct–Dec 2026) will set a record on high season and the higher passenger charge, with FY2027 profit up 41.7% (KGI). This is a broker forecast; AOT has not reported that quarter, and the same KGI note says its outlook rests on uncertain Middle East conditions.",
-   "th": "ข้ออ้าง: งบต่ำกว่าคาดเป็นเรื่องชั่วคราว ไตรมาส 1 ปีงบ 70 (ต.ค.–ธ.ค. 69) จะทำสถิติสูงสุดจากไฮซีซันและค่าบริการผู้โดยสารที่สูงขึ้น และกำไรปีงบ 70 โต 41.7% (เคจีไอ) เป็นการคาดการณ์ของโบรกเกอร์ AOT ยังไม่ได้รายงานไตรมาสนั้น และบทวิเคราะห์เดียวกันระบุว่ายังมีความไม่แน่นอนจากตะวันออกกลาง",
-   "url": "https://www.efin.finance/th/stock/news/detail/FzF1AA",
-   "check": "Check AOT's monthly passenger statistics for Oct–Nov 2026 and the Q1 FY2027 result when released."
+   "en": "Claim: Nvidia has ordered Dell and Supermicro to halt all server deliveries to Thailand, Malaysia, Singapore and Indonesia. This rests on three unnamed sources in a Financial Times report relayed by The Nation; Nvidia declined to comment, the duration is unclear, and no Thai buyer or order value was named.",
+   "th": "ข้ออ้าง: Nvidia สั่งให้ Dell และ Supermicro ระงับการส่งมอบเซิร์ฟเวอร์ทั้งหมดไปไทย มาเลเซีย สิงคโปร์ และอินโดนีเซีย อ้างอิงแหล่งข่าวไม่ระบุนาม 3 รายในรายงาน Financial Times ที่ The Nation นำมาเผยแพร่ Nvidia ไม่ขอแสดงความเห็น ไม่ทราบระยะเวลา และไม่ระบุผู้ซื้อหรือมูลค่าคำสั่งซื้อในไทย",
+   "url": "https://www.nationthailand.com/business/trade/40073964",
+   "check": "Look for an Nvidia or US Commerce statement, any licence/exemption guidance, and whether Thai buyers confirm cancelled or delayed orders."
   },
   {
-   "en": "Claim: the drop is only about the earnings miss. The pages opened show market-wide pressure too: SET -1.59% on 25 Nov and -0.98% on 26 Nov (Bangkok Biz News cites NVIDIA chip-export worries hitting data-centre and utility-linked stocks, though AOT is not named as affected). AOT fell more than the index on both days, so how much is company-specific versus market-wide is not established; no AOT filing was opened.",
-   "th": "ข้ออ้าง: การลงของ AOT เกิดจากงบต่ำกว่าคาดเท่านั้น หน้าที่เปิดดูแสดงว่าตลาดโดยรวมก็ถูกกดดัน: SET -1.59% วันที่ 25 พ.ย. และ -0.98% วันที่ 26 พ.ย. (กรุงเทพธุรกิจระบุความกังวลเรื่องควบคุมส่งออกชิปของ NVIDIA กดหุ้นดาต้าเซ็นเตอร์และสาธารณูปโภคที่เกี่ยวข้อง แต่ไม่ได้ระบุชื่อ AOT) AOT ลงมากกว่าดัชนีทั้งสองวัน จึงยังไม่ทราบว่าส่วนใดมาจากปัจจัยเฉพาะตัวหรือตลาดโดยรวม และไม่ได้เปิดเอกสารที่ AOT ยื่นต่อ SET",
-   "url": "https://www.bangkokbiznews.com/finance/stock/1262520",
-   "check": "Compare AOT's move with SET and peers over several days, and read AOT's SET filing and MD&A for the impairment and cost breakdown."
+   "en": "Claim: the halt will delay Thai data-centre projects and the power demand GULF expects. No page opened shows a GULF project delayed or a GULF statement; the market move on GULF was small (-1.31% on 26 Nov, then +2.21%). Kaohoon International says only that a prolonged halt 'could' delay projects.",
+   "th": "ข้ออ้าง: การระงับส่งมอบจะทำให้โครงการดาต้าเซ็นเตอร์ในไทยและความต้องการไฟฟ้าที่ GULF คาดไว้ล่าช้า ในหน้าที่เปิดดูไม่มีหลักฐานว่าโครงการของ GULF ล่าช้าหรือมีแถลงการณ์จาก GULF ราคา GULF ขยับไม่มาก (-1.31% วันที่ 26 พ.ย. แล้ว +2.21%) Kaohoon International ระบุเพียงว่าหากระงับยืดเยื้อ 'อาจ' ทำให้โครงการล่าช้า",
+   "url": "https://www.kaohooninternational.com/markets/595534",
+   "check": "Read GULF's SET filings and investor materials for data-centre power contracts, and watch BOI approvals and any official US licensing guidance."
   },
   {
-   "en": "Claim: the tourism recovery (foreign arrivals back to about 80% of pre-COVID in 2027, per KGI) and the pending inbound duty-free decision will lift income. Management says the duty-free matter awaits Cabinet acknowledgement and would not reopen in the old form; no decision or date was found.",
-   "th": "ข้ออ้าง: การท่องเที่ยวฟื้น (นักท่องเที่ยวต่างชาติกลับมาราว 80% ของก่อนโควิดในปี 70 ตามเคจีไอ) และเรื่องร้านค้าปลอดอากรขาเข้าจะหนุนรายได้ ฝ่ายบริหารระบุว่ารอ ครม. รับทราบ และหากเปิดจะไม่เหมือนเดิม ไม่พบมติหรือกำหนดวัน",
-   "url": "https://www.efin.finance/th/stock/news/detail/FzF1AA",
-   "check": "Watch for a Cabinet decision and AOT's duty-free announcements; check monthly arrivals data."
+   "en": "Claim: Thai banks may suspend data-centre loans. In the sources opened there is no confirmation for Thailand; the only loan suspension reported (about USD 500m) concerns a Singapore cloud provider, per Thairath (page found in search, not opened).",
+   "th": "ข้ออ้าง: ธนาคารไทยอาจระงับสินเชื่อดาต้าเซ็นเตอร์ ในแหล่งที่เปิดดูไม่มีการยืนยันในไทย การระงับสินเชื่อที่มีรายงาน (ราว 500 ล้านดอลลาร์ สรอ.) เป็นของผู้ให้บริการคลาวด์ในสิงคโปร์ ตาม Thairath (พบจากผลค้นหา ไม่ได้เปิดหน้าเต็ม)",
+   "url": null,
+   "check": "Check Bank of Thailand or bank statements and Thai data-centre lender disclosures before assuming any Thai exposure."
   }
  ],
- "lesson": "A stock can fall on company news and on a market-wide sell-off at the same time; before blaming one cause, compare the stock with the index and peers on the same day, then read the company's own filing."
+ "lesson": "A single-source report from anonymous sources can move prices before anyone confirms it; separate what the rule says (published, dated) from what a newspaper says companies will do, and check whether the price move is big enough to matter for credit."
 }
