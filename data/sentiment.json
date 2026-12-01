@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 07:37 (Bangkok, UTC+7)",
+ "updated": "2026-12-01 07:41 (Bangkok, UTC+7)",
  "company": "GULF",
  "story": "Nvidia server-shipment halt to Thailand (FT report, 26 Nov 2026): does it threaten Thailand's data-centre build-out and data-centre-linked names such as GULF?",
  "story_th": "Nvidia ระงับส่งเซิร์ฟเวอร์มายังไทย (รายงาน FT 26 พ.ย. 69): กระทบการลงทุนดาต้าเซ็นเตอร์ของไทยและหุ้นที่เกี่ยวข้อง เช่น GULF หรือไม่?",
@@ -11,16 +11,22 @@
    "src": "The Nation Thailand (citing FT, Reuters)"
   },
   {
-   "en": "Market reaction: on 26 Nov afternoon, power, telecom and industrial-estate stocks fell: at 2:10 PM GULF -0.44% (THB 57.00), BGRIM -3.56%, WHA -5.12%, AMATA -7.57%. GULF closed 26 Nov at THB 56.50 (-1.31%) and rebounded 2.21% to THB 57.75 on 27 Nov as SET rose 1.83%.",
-   "th": "ปฏิกิริยาตลาด: บ่ายวันที่ 26 พ.ย. หุ้นไฟฟ้า โทรคมนาคม และนิคมอุตสาหกรรมปรับลง ณ 14:10 น. GULF -0.44% (57.00 บาท) BGRIM -3.56% WHA -5.12% AMATA -7.57% GULF ปิด 26 พ.ย. ที่ 56.50 บาท (-1.31%) และฟื้น 2.21% เป็น 57.75 บาท วันที่ 27 พ.ย. ขณะที่ SET เพิ่ม 1.83%",
-   "url": "https://www.kaohooninternational.com/markets/595534",
-   "src": "Kaohoon International; Thansettakij"
+   "en": "Market reaction: on 26 Nov afternoon, power, telecom and industrial-estate stocks fell (GULF closed 26 Nov at THB 56.50, -1.31%; BGRIM -3.56%, WHA -5.12%, AMATA -7.57% at 2:10 PM). GULF then rebounded 2.21% to THB 57.75 on 27 Nov and rose a further 3.90% to THB 60.00 on 30 Nov (SET +2.11%) on the uptick-rule return and a global rebound. The 26 Nov drop was therefore partly reversed within two trading days.",
+   "th": "ปฏิกิริยาตลาด: บ่ายวันที่ 26 พ.ย. หุ้นไฟฟ้า โทรคมนาคม และนิคมอุตสาหกรรมปรับลง (GULF ปิด 26 พ.ย. ที่ 56.50 บาท -1.31% ส่วน ณ 14:10 น. BGRIM -3.56% WHA -5.12% AMATA -7.57%) จากนั้น GULF ฟื้น 2.21% เป็น 57.75 บาทวันที่ 27 พ.ย. และเพิ่มอีก 3.90% เป็น 60.00 บาทวันที่ 30 พ.ย. (SET +2.11%) จากการกลับมาใช้ Uptick Rule และตลาดโลกฟื้น การลดลงเมื่อ 26 พ.ย. จึงกลับคืนบางส่วนภายใน 2 วันทำการ",
+   "url": "https://www.bangkokbiznews.com/finance/stock/1262976",
+   "src": "Bangkok Biz News (30 Nov); earlier figures from Kaohoon International / Thansettakij, 26-27 Nov"
   },
   {
    "en": "Distributor view: Ingram Micro (Thailand), an authorised Nvidia distributor, dismissed concerns of AI-server supply disruption (Bangkok Post, 28 Nov). The page I opened is partly garbled, so only its headline and lead are relied on here; check the full text before quoting.",
    "th": "มุมมองผู้จัดจำหน่าย: อินแกรม ไมโคร (ประเทศไทย) ผู้จัดจำหน่าย Nvidia ที่ได้รับอนุญาต ปฏิเสธความกังวลเรื่องการขาดแคลนเซิร์ฟเวอร์ AI (Bangkok Post 28 พ.ย.) หน้าที่เปิดดูมีข้อความบางส่วนผิดเพี้ยน จึงอ้างอิงเฉพาะหัวข้อและย่อหน้าแรก ควรอ่านฉบับเต็มก่อนอ้างอิง",
    "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban",
    "src": "Bangkok Post"
+  },
+  {
+   "en": "Official view: on 30 Nov the BOT spokesperson said the impact on Thailand from the US advanced-chip controls should not be large, because most Thai AI activity does not yet depend heavily on advanced chips, and cloud, colocation data-centre and disaster-recovery services are operating normally. She said the US measures add licensing and reporting requirements rather than ban business outright, and that projects signed this year are unlikely to be significantly affected. This is an assessment, not a forecast of any company's results.",
+   "th": "มุมมองทางการ: วันที่ 30 พ.ย. โฆษก ธปท. ประเมินว่าผลกระทบต่อไทยจากมาตรการควบคุมชิปขั้นสูงของสหรัฐฯ ไม่น่าจะมาก เพราะอุตสาหกรรม AI ของไทยส่วนใหญ่ยังไม่พึ่งพาชิปขั้นสูงในสัดส่วนสูง และธุรกิจคลาวด์ โคโลเคชันดาต้าเซ็นเตอร์ และศูนย์สำรองข้อมูลยังดำเนินงานตามปกติ มาตรการของสหรัฐฯ เน้นเพิ่มข้อกำหนดด้านใบอนุญาตและการรายงานมากกว่าการห้ามดำเนินธุรกิจ และโครงการที่ลงนามในปีนี้ไม่น่าได้รับผลกระทบอย่างมีนัยสำคัญ ทั้งนี้เป็นการประเมิน ไม่ใช่การคาดการณ์ผลประกอบการบริษัทใด",
+   "url": "https://www.kaohoon.com/news/local/885739",
+   "src": "Kaohoon (BOT briefing, 30 Nov)"
   }
  ],
  "unverified": [
@@ -28,18 +34,18 @@
    "en": "Claim: Nvidia has ordered Dell and Supermicro to halt all server deliveries to Thailand, Malaysia, Singapore and Indonesia. This rests on three unnamed sources in a Financial Times report relayed by The Nation; Nvidia declined to comment, the duration is unclear, and no Thai buyer or order value was named.",
    "th": "ข้ออ้าง: Nvidia สั่งให้ Dell และ Supermicro ระงับการส่งมอบเซิร์ฟเวอร์ทั้งหมดไปไทย มาเลเซีย สิงคโปร์ และอินโดนีเซีย อ้างอิงแหล่งข่าวไม่ระบุนาม 3 รายในรายงาน Financial Times ที่ The Nation นำมาเผยแพร่ Nvidia ไม่ขอแสดงความเห็น ไม่ทราบระยะเวลา และไม่ระบุผู้ซื้อหรือมูลค่าคำสั่งซื้อในไทย",
    "url": "https://www.nationthailand.com/business/trade/40073964",
-   "check": "Look for an Nvidia or US Commerce statement, any licence/exemption guidance, and whether Thai buyers confirm cancelled or delayed orders."
+   "check": "Look for an Nvidia or US Commerce statement, any licence/exemption guidance, and whether Thai buyers confirm cancelled or delayed orders. Update 1 Dec: the Nation page (FT report, 26 Nov) says Nvidia declined to comment and the duration of the halt is unknown; no Nvidia or US statement was found in the pages opened."
   },
   {
-   "en": "Claim: the halt will delay Thai data-centre projects and the power demand GULF expects. No page opened shows a GULF project delayed or a GULF statement; the market move on GULF was small (-1.31% on 26 Nov, then +2.21%). Kaohoon International says only that a prolonged halt 'could' delay projects.",
-   "th": "ข้ออ้าง: การระงับส่งมอบจะทำให้โครงการดาต้าเซ็นเตอร์ในไทยและความต้องการไฟฟ้าที่ GULF คาดไว้ล่าช้า ในหน้าที่เปิดดูไม่มีหลักฐานว่าโครงการของ GULF ล่าช้าหรือมีแถลงการณ์จาก GULF ราคา GULF ขยับไม่มาก (-1.31% วันที่ 26 พ.ย. แล้ว +2.21%) Kaohoon International ระบุเพียงว่าหากระงับยืดเยื้อ 'อาจ' ทำให้โครงการล่าช้า",
-   "url": "https://www.kaohooninternational.com/markets/595534",
+   "en": "Claim: the halt will delay Thai data-centre projects and the power demand GULF expects. In the pages opened, Krungsri Securities (27 Nov note, Kaohoon 30 Nov) keeps its Q4/2026 profit estimate of THB 8,000-8,500m and Buy rating and names US tax-policy uncertainty, not the shipment halt, as the short-term risk to power-sector data-centre investment; GULF has not disclosed any delay in the sources opened.",
+   "th": "ข้ออ้าง: การระงับส่งมอบจะทำให้โครงการดาต้าเซ็นเตอร์ในไทยและความต้องการไฟฟ้าที่ GULF คาดไว้ล่าช้า ในหน้าที่เปิดดู บล.กรุงศรี (บทวิเคราะห์ 27 พ.ย. ข่าวหุ้น 30 พ.ย.) ยังคงประมาณการกำไรปกติไตรมาส 4/69 ที่ 8,000-8,500 ล้านบาทและคำแนะนำซื้อ และระบุว่าความเสี่ยงระยะสั้นต่อการลงทุนดาต้าเซ็นเตอร์ของกลุ่มไฟฟ้าคือความไม่แน่นอนด้านนโยบายภาษีสหรัฐฯ ไม่ใช่การระงับส่งมอบ และไม่พบการเปิดเผยว่า GULF ล่าช้าในแหล่งที่เปิดดู",
+   "url": "https://www.kaohoon.com/breakingnews/885522",
    "check": "Read GULF's SET filings and investor materials for data-centre power contracts, and watch BOI approvals and any official US licensing guidance."
   },
   {
-   "en": "Claim: Thai banks may suspend data-centre loans. In the sources opened there is no confirmation for Thailand; the only loan suspension reported (about USD 500m) concerns a Singapore cloud provider, per Thairath (page found in search, not opened).",
-   "th": "ข้ออ้าง: ธนาคารไทยอาจระงับสินเชื่อดาต้าเซ็นเตอร์ ในแหล่งที่เปิดดูไม่มีการยืนยันในไทย การระงับสินเชื่อที่มีรายงาน (ราว 500 ล้านดอลลาร์ สรอ.) เป็นของผู้ให้บริการคลาวด์ในสิงคโปร์ ตาม Thairath (พบจากผลค้นหา ไม่ได้เปิดหน้าเต็ม)",
-   "url": null,
+   "en": "Claim: Thai banks may suspend data-centre loans / loan demand may fall. The only item opened is KGI (Bangkok Biz News, 30 Nov), which says some investors worry that weaker data-centre investment and lower FDI could hurt tech supply chains and some loan demand; it is an investor concern, not a bank statement. No Thai bank announcement of suspended data-centre lending was found.",
+   "th": "ข้ออ้าง: ธนาคารไทยอาจระงับสินเชื่อดาต้าเซ็นเตอร์ / ความต้องการสินเชื่ออาจลดลง ที่เปิดดูมีเพียง บล.เคจีไอ (กรุงเทพธุรกิจ 30 พ.ย.) ที่ระบุว่านักลงทุนบางส่วนกังวลว่าการลงทุนดาต้าเซ็นเตอร์และ FDI ที่ลดลงอาจกระทบห่วงโซ่อุปทานเทคโนโลยีและความต้องการสินเชื่อบางกลุ่ม ซึ่งเป็นความกังวลของนักลงทุน ไม่ใช่ถ้อยแถลงของธนาคาร และไม่พบประกาศของธนาคารไทยว่าระงับสินเชื่อดาต้าเซ็นเตอร์",
+   "url": "https://www.bangkokbiznews.com/finance/stock/1262889",
    "check": "Check Bank of Thailand or bank statements and Thai data-centre lender disclosures before assuming any Thai exposure."
   }
  ],

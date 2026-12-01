@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 07:37 (Bangkok, UTC+7)",
- "checked": "30 Nov 2026",
+ "updated": "2026-12-01 07:41 (Bangkok, UTC+7)",
+ "checked": "1 Dec 2026",
  "items": [
   {
    "sym": "CPN",
@@ -52,7 +52,7 @@
    "rating": "AA-",
    "outlook": "Stable",
    "date": "IR page checked 6 Nov 2026 (TRIS AA- Stable; Aug 2026 bond rating also AA-/Stable)",
-   "change": "n/a — no new TRIS action on news feed 26-27 Nov (checked 30 Nov 2026)",
+   "change": "n/a — no new TRIS action on news feed 26-30 Nov (checked 1 Dec 2026)",
    "flag": "none",
    "url": "https://investor.gulf.co.th/th/debenture/credit-ratings",
    "url2": "https://www.trisrating.com/api/rating-news"
@@ -74,7 +74,7 @@
    "rating": "A+",
    "outlook": "Negative (from Stable)",
    "date": "25 Sep 2026",
-   "change": "Downgrade-risk watch: outlook Negative (from Stable, 25 Sep 2026); TRIS 4 Nov says US acquisition has no immediate rating impact; no new TRIS action 26-27 Nov (checked 30 Nov 2026)",
+   "change": "Downgrade-risk watch: outlook Negative (from Stable, 25 Sep 2026); TRIS 4 Nov says US acquisition has no immediate rating impact; no new TRIS action 26-30 Nov (checked 1 Dec 2026)",
    "flag": "down",
    "url": "https://hoonsmart.com/archives/440608",
    "url2": "https://www.trisrating.com/api/rating-news"
