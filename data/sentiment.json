@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 07:41 (Bangkok, UTC+7)",
+ "updated": "2026-12-02 08:05 (Bangkok, UTC+7)",
  "company": "GULF",
  "story": "Nvidia server-shipment halt to Thailand (FT report, 26 Nov 2026): does it threaten Thailand's data-centre build-out and data-centre-linked names such as GULF?",
  "story_th": "Nvidia ระงับส่งเซิร์ฟเวอร์มายังไทย (รายงาน FT 26 พ.ย. 69): กระทบการลงทุนดาต้าเซ็นเตอร์ของไทยและหุ้นที่เกี่ยวข้อง เช่น GULF หรือไม่?",
@@ -27,6 +27,12 @@
    "th": "มุมมองทางการ: วันที่ 30 พ.ย. โฆษก ธปท. ประเมินว่าผลกระทบต่อไทยจากมาตรการควบคุมชิปขั้นสูงของสหรัฐฯ ไม่น่าจะมาก เพราะอุตสาหกรรม AI ของไทยส่วนใหญ่ยังไม่พึ่งพาชิปขั้นสูงในสัดส่วนสูง และธุรกิจคลาวด์ โคโลเคชันดาต้าเซ็นเตอร์ และศูนย์สำรองข้อมูลยังดำเนินงานตามปกติ มาตรการของสหรัฐฯ เน้นเพิ่มข้อกำหนดด้านใบอนุญาตและการรายงานมากกว่าการห้ามดำเนินธุรกิจ และโครงการที่ลงนามในปีนี้ไม่น่าได้รับผลกระทบอย่างมีนัยสำคัญ ทั้งนี้เป็นการประเมิน ไม่ใช่การคาดการณ์ผลประกอบการบริษัทใด",
    "url": "https://www.kaohoon.com/news/local/885739",
    "src": "Kaohoon (BOT briefing, 30 Nov)"
+  },
+  {
+   "en": "Flow check: on Mon 30 Nov foreign NVDR trading was a net sell of about 2.0m GULF shares (SET data via Kaohoon), even as GULF closed +3.90% that day; on Tue 1 Dec the SET fell 0.21% with no new Nvidia/Thai-data-centre development found in the pages opened (The Bangkok Insight). The Nation article (26 Nov) still reads as an unconfirmed FT report; I found no later page confirming or denying the shipment halt.",
+   "th": "ตรวจการไหลของเงิน: วันจันทร์ที่ 30 พ.ย. ต่างชาติผ่าน NVDR ขายสุทธิ GULF ราว 2.0 ล้านหุ้น (ข้อมูล SET ผ่านข่าวหุ้น) แม้ GULF ปิดบวก 3.90% ในวันนั้น วันอังคารที่ 1 ธ.ค. SET ลด 0.21% และไม่พบความคืบหน้าใหม่เรื่อง Nvidia/ดาต้าเซ็นเตอร์ไทยในหน้าที่เปิดดู (The Bangkok Insight) บทความ The Nation (26 พ.ย.) ยังเป็นรายงาน FT ที่ยังไม่ได้รับการยืนยัน และไม่พบหน้าใหม่ที่ยืนยันหรือปฏิเสธการระงับการส่งมอบ",
+   "url": "https://www.kaohoon.com/summary/885563",
+   "src": "Kaohoon (SET NVDR data, 30 Nov); The Bangkok Insight (1 Dec)"
   }
  ],
  "unverified": [
