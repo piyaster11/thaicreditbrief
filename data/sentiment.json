@@ -1,59 +1,47 @@
 {
- "updated": "2026-12-02 08:05 (Bangkok, UTC+7)",
- "company": "GULF",
- "story": "Nvidia server-shipment halt to Thailand (FT report, 26 Nov 2026): does it threaten Thailand's data-centre build-out and data-centre-linked names such as GULF?",
- "story_th": "Nvidia ระงับส่งเซิร์ฟเวอร์มายังไทย (รายงาน FT 26 พ.ย. 69): กระทบการลงทุนดาต้าเซ็นเตอร์ของไทยและหุ้นที่เกี่ยวข้อง เช่น GULF หรือไม่?",
+ "updated": "2026-12-03 08:00 (Bangkok, UTC+7)",
+ "company": "SET / market",
+ "story": "SET fell 0.71% on 2 Dec 2026: is it oil and Fed-hike fear, and does the 'Fed will hike next week' call hold?",
+ "story_th": "SET ร่วง 0.71% วันที่ 2 ธ.ค. 69: เกิดจากน้ำมันและความกังวลเฟดขึ้นดอกเบี้ยจริงหรือไม่ และ 'เฟดจะขึ้นดอกเบี้ยสัปดาห์หน้า' ยืนยันได้แค่ไหน?",
  "verified": [
   {
-   "en": "New US rule: the US Commerce Department licence requirement for specified advanced processors to Thailand, Malaysia, Singapore, Indonesia and Brazil took effect on 19 Nov 2026; US-headquartered recipients (or those with a US ultimate parent) can receive shipments under an exemption with reporting. Thailand's Commerce Ministry said on 18 Nov that chip-supply uncertainty could affect data-centre investment and that the affected US chip categories were about 0.7% of Thai chip imports (preliminary).",
-   "th": "กฎใหม่ของสหรัฐฯ: ข้อกำหนดใบอนุญาตส่งออกชิปขั้นสูงของกระทรวงพาณิชย์สหรัฐฯ ไปยังไทย มาเลเซีย สิงคโปร์ อินโดนีเซีย และบราซิล มีผลตั้งแต่ 19 พ.ย. 69 ผู้รับที่มีสำนักงานใหญ่ในสหรัฐฯ (หรือบริษัทแม่สุดท้ายอยู่ในสหรัฐฯ) ได้รับยกเว้นโดยมีเงื่อนไขการรายงาน กระทรวงพาณิชย์ไทยระบุเมื่อ 18 พ.ย. ว่าความไม่แน่นอนด้านชิปอาจกระทบการลงทุนดาต้าเซ็นเตอร์ และชิปสหรัฐฯ ในหมวดที่ถูกควบคุมคิดเป็นราว 0.7% ของการนำเข้าชิปไทย (ประเมินเบื้องต้น)",
-   "url": "https://www.nationthailand.com/business/trade/40073964",
-   "src": "The Nation Thailand (citing FT, Reuters)"
+   "en": "Market data: SET closed at 1,457.04, -10.47 points (-0.71%), value THB 71,198.40m, range 1,452.71-1,465.89 on 2 Dec; this is exchange data reported by Kaohoon and Infoquest.",
+   "th": "ข้อมูลตลาด: SET ปิด 1,457.04 จุด -10.47 จุด (-0.71%) มูลค่า 71,198.40 ล้านบาท กรอบ 1,452.71-1,465.89 วันที่ 2 ธ.ค. เป็นข้อมูลตลาดที่ข่าวหุ้นและอินโฟเควสท์รายงานตรงกัน",
+   "url": "https://www.kaohoon.com/breakingnews/886548",
+   "src": "Kaohoon; Infoquest"
   },
   {
-   "en": "Market reaction: on 26 Nov afternoon, power, telecom and industrial-estate stocks fell (GULF closed 26 Nov at THB 56.50, -1.31%; BGRIM -3.56%, WHA -5.12%, AMATA -7.57% at 2:10 PM). GULF then rebounded 2.21% to THB 57.75 on 27 Nov and rose a further 3.90% to THB 60.00 on 30 Nov (SET +2.11%) on the uptick-rule return and a global rebound. The 26 Nov drop was therefore partly reversed within two trading days.",
-   "th": "ปฏิกิริยาตลาด: บ่ายวันที่ 26 พ.ย. หุ้นไฟฟ้า โทรคมนาคม และนิคมอุตสาหกรรมปรับลง (GULF ปิด 26 พ.ย. ที่ 56.50 บาท -1.31% ส่วน ณ 14:10 น. BGRIM -3.56% WHA -5.12% AMATA -7.57%) จากนั้น GULF ฟื้น 2.21% เป็น 57.75 บาทวันที่ 27 พ.ย. และเพิ่มอีก 3.90% เป็น 60.00 บาทวันที่ 30 พ.ย. (SET +2.11%) จากการกลับมาใช้ Uptick Rule และตลาดโลกฟื้น การลดลงเมื่อ 26 พ.ย. จึงกลับคืนบางส่วนภายใน 2 วันทำการ",
-   "url": "https://www.bangkokbiznews.com/finance/stock/1262976",
-   "src": "Bangkok Biz News (30 Nov); earlier figures from Kaohoon International / Thansettakij, 26-27 Nov"
+   "en": "Baht and flows: USD/THB closed at 34.09 (open 33.94-33.96; day range 33.80-34.09) and foreigners were net sellers of THB 3,343.62m on the day, per Infoquest's market wrap.",
+   "th": "บาทและเงินทุน: USD/THB ปิด 34.09 (เปิด 33.94-33.96 กรอบ 33.80-34.09) และต่างชาติขายสุทธิ 3,343.62 ล้านบาท ตามสรุปตลาดของอินโฟเควสท์",
+   "url": "https://www.infoquest.co.th/2026/688922",
+   "src": "Infoquest"
   },
   {
-   "en": "Distributor view: Ingram Micro (Thailand), an authorised Nvidia distributor, dismissed concerns of AI-server supply disruption (Bangkok Post, 28 Nov). The page I opened is partly garbled, so only its headline and lead are relied on here; check the full text before quoting.",
-   "th": "มุมมองผู้จัดจำหน่าย: อินแกรม ไมโคร (ประเทศไทย) ผู้จัดจำหน่าย Nvidia ที่ได้รับอนุญาต ปฏิเสธความกังวลเรื่องการขาดแคลนเซิร์ฟเวอร์ AI (Bangkok Post 28 พ.ย.) หน้าที่เปิดดูมีข้อความบางส่วนผิดเพี้ยน จึงอ้างอิงเฉพาะหัวข้อและย่อหน้าแรก ควรอ่านฉบับเต็มก่อนอ้างอิง",
-   "url": "https://www.bangkokpost.com/business/general/3362529/distributors-shrug-off-nvidia-chip-ban",
-   "src": "Bangkok Post"
-  },
-  {
-   "en": "Official view: on 30 Nov the BOT spokesperson said the impact on Thailand from the US advanced-chip controls should not be large, because most Thai AI activity does not yet depend heavily on advanced chips, and cloud, colocation data-centre and disaster-recovery services are operating normally. She said the US measures add licensing and reporting requirements rather than ban business outright, and that projects signed this year are unlikely to be significantly affected. This is an assessment, not a forecast of any company's results.",
-   "th": "มุมมองทางการ: วันที่ 30 พ.ย. โฆษก ธปท. ประเมินว่าผลกระทบต่อไทยจากมาตรการควบคุมชิปขั้นสูงของสหรัฐฯ ไม่น่าจะมาก เพราะอุตสาหกรรม AI ของไทยส่วนใหญ่ยังไม่พึ่งพาชิปขั้นสูงในสัดส่วนสูง และธุรกิจคลาวด์ โคโลเคชันดาต้าเซ็นเตอร์ และศูนย์สำรองข้อมูลยังดำเนินงานตามปกติ มาตรการของสหรัฐฯ เน้นเพิ่มข้อกำหนดด้านใบอนุญาตและการรายงานมากกว่าการห้ามดำเนินธุรกิจ และโครงการที่ลงนามในปีนี้ไม่น่าได้รับผลกระทบอย่างมีนัยสำคัญ ทั้งนี้เป็นการประเมิน ไม่ใช่การคาดการณ์ผลประกอบการบริษัทใด",
-   "url": "https://www.kaohoon.com/news/local/885739",
-   "src": "Kaohoon (BOT briefing, 30 Nov)"
-  },
-  {
-   "en": "Flow check: on Mon 30 Nov foreign NVDR trading was a net sell of about 2.0m GULF shares (SET data via Kaohoon), even as GULF closed +3.90% that day; on Tue 1 Dec the SET fell 0.21% with no new Nvidia/Thai-data-centre development found in the pages opened (The Bangkok Insight). The Nation article (26 Nov) still reads as an unconfirmed FT report; I found no later page confirming or denying the shipment halt.",
-   "th": "ตรวจการไหลของเงิน: วันจันทร์ที่ 30 พ.ย. ต่างชาติผ่าน NVDR ขายสุทธิ GULF ราว 2.0 ล้านหุ้น (ข้อมูล SET ผ่านข่าวหุ้น) แม้ GULF ปิดบวก 3.90% ในวันนั้น วันอังคารที่ 1 ธ.ค. SET ลด 0.21% และไม่พบความคืบหน้าใหม่เรื่อง Nvidia/ดาต้าเซ็นเตอร์ไทยในหน้าที่เปิดดู (The Bangkok Insight) บทความ The Nation (26 พ.ย.) ยังเป็นรายงาน FT ที่ยังไม่ได้รับการยืนยัน และไม่พบหน้าใหม่ที่ยืนยันหรือปฏิเสธการระงับการส่งมอบ",
-   "url": "https://www.kaohoon.com/summary/885563",
-   "src": "Kaohoon (SET NVDR data, 30 Nov); The Bangkok Insight (1 Dec)"
+   "en": "Sentiment data: BOT's November business sentiment index was 47.6, up from 45.2 in October (as quoted by Infoquest); the main October releases from BOT (30 Nov) show headline inflation rising on energy and fresh food.",
+   "th": "ข้อมูลความเชื่อมั่น: ดัชนีความเชื่อมั่นทางธุรกิจ ธปท. เดือน พ.ย. อยู่ที่ 47.6 จาก 45.2 ในเดือน ต.ค. (อ้างจากอินโฟเควสท์) และข่าว ธปท. 30 พ.ย. ระบุเงินเฟ้อทั่วไปเพิ่มจากพลังงานและอาหารสด",
+   "url": "https://www.bot.or.th/th/news-and-media/news/news-20261130.html",
+   "src": "Infoquest; Bank of Thailand"
   }
  ],
  "unverified": [
   {
-   "en": "Claim: Nvidia has ordered Dell and Supermicro to halt all server deliveries to Thailand, Malaysia, Singapore and Indonesia. This rests on three unnamed sources in a Financial Times report relayed by The Nation; Nvidia declined to comment, the duration is unclear, and no Thai buyer or order value was named.",
-   "th": "ข้ออ้าง: Nvidia สั่งให้ Dell และ Supermicro ระงับการส่งมอบเซิร์ฟเวอร์ทั้งหมดไปไทย มาเลเซีย สิงคโปร์ และอินโดนีเซีย อ้างอิงแหล่งข่าวไม่ระบุนาม 3 รายในรายงาน Financial Times ที่ The Nation นำมาเผยแพร่ Nvidia ไม่ขอแสดงความเห็น ไม่ทราบระยะเวลา และไม่ระบุผู้ซื้อหรือมูลค่าคำสั่งซื้อในไทย",
-   "url": "https://www.nationthailand.com/business/trade/40073964",
-   "check": "Look for an Nvidia or US Commerce statement, any licence/exemption guidance, and whether Thai buyers confirm cancelled or delayed orders. Update 1 Dec: the Nation page (FT report, 26 Nov) says Nvidia declined to comment and the duration of the halt is unknown; no Nvidia or US statement was found in the pages opened."
+   "en": "Claim: the SET fall was caused by oil and bond yields. This is one broker's reading (FSS International via Kaohoon) of a day when sell-offs were spread across electronics, banks and transport; it is not a measured attribution, and the Houthi/Hormuz reports are cited second-hand, not confirmed on a primary page.",
+   "th": "ข้ออ้าง: SET ลงเพราะน้ำมันและบอนด์ยีลด์ เป็นการอธิบายของนักวิเคราะห์รายเดียว (เอฟเอสเอส ผ่านข่าวหุ้น) ในวันที่แรงขายกระจายหลายกลุ่ม ไม่ใช่การวัดสาเหตุ และข่าวฮูตี/ฮอร์มุซอ้างผ่านสื่อ ไม่ได้ยืนยันจากต้นทาง",
+   "url": "https://www.kaohoon.com/breakingnews/886548",
+   "check": "Check Brent and US Treasury yield moves on 2 Dec against SET sector moves; check the primary news reports."
   },
   {
-   "en": "Claim: the halt will delay Thai data-centre projects and the power demand GULF expects. In the pages opened, Krungsri Securities (27 Nov note, Kaohoon 30 Nov) keeps its Q4/2026 profit estimate of THB 8,000-8,500m and Buy rating and names US tax-policy uncertainty, not the shipment halt, as the short-term risk to power-sector data-centre investment; GULF has not disclosed any delay in the sources opened.",
-   "th": "ข้ออ้าง: การระงับส่งมอบจะทำให้โครงการดาต้าเซ็นเตอร์ในไทยและความต้องการไฟฟ้าที่ GULF คาดไว้ล่าช้า ในหน้าที่เปิดดู บล.กรุงศรี (บทวิเคราะห์ 27 พ.ย. ข่าวหุ้น 30 พ.ย.) ยังคงประมาณการกำไรปกติไตรมาส 4/69 ที่ 8,000-8,500 ล้านบาทและคำแนะนำซื้อ และระบุว่าความเสี่ยงระยะสั้นต่อการลงทุนดาต้าเซ็นเตอร์ของกลุ่มไฟฟ้าคือความไม่แน่นอนด้านนโยบายภาษีสหรัฐฯ ไม่ใช่การระงับส่งมอบ และไม่พบการเปิดเผยว่า GULF ล่าช้าในแหล่งที่เปิดดู",
-   "url": "https://www.kaohoon.com/breakingnews/885522",
-   "check": "Read GULF's SET filings and investor materials for data-centre power contracts, and watch BOI approvals and any official US licensing guidance."
+   "en": "Claim: the Fed will hike at its meeting next week. The Bangkok Bank dealer only said the market 'began pricing in' a hike; the Fed has not decided, and the page opened gives no probability.",
+   "th": "ข้ออ้าง: เฟดจะขึ้นดอกเบี้ยในการประชุมสัปดาห์หน้า นักบริหารเงินธนาคารกรุงเทพกล่าวเพียงว่าตลาด 'เริ่ม price-in' การขึ้นดอกเบี้ย เฟดยังไม่ได้ตัดสินใจ และหน้าที่เปิดดูไม่มีตัวเลขความน่าจะเป็น",
+   "url": "https://www.infoquest.co.th/2026/688922",
+   "check": "Check CME FedWatch and the Fed's own statement after the meeting."
   },
   {
-   "en": "Claim: Thai banks may suspend data-centre loans / loan demand may fall. The only item opened is KGI (Bangkok Biz News, 30 Nov), which says some investors worry that weaker data-centre investment and lower FDI could hurt tech supply chains and some loan demand; it is an investor concern, not a bank statement. No Thai bank announcement of suspended data-centre lending was found.",
-   "th": "ข้ออ้าง: ธนาคารไทยอาจระงับสินเชื่อดาต้าเซ็นเตอร์ / ความต้องการสินเชื่ออาจลดลง ที่เปิดดูมีเพียง บล.เคจีไอ (กรุงเทพธุรกิจ 30 พ.ย.) ที่ระบุว่านักลงทุนบางส่วนกังวลว่าการลงทุนดาต้าเซ็นเตอร์และ FDI ที่ลดลงอาจกระทบห่วงโซ่อุปทานเทคโนโลยีและความต้องการสินเชื่อบางกลุ่ม ซึ่งเป็นความกังวลของนักลงทุน ไม่ใช่ถ้อยแถลงของธนาคาร และไม่พบประกาศของธนาคารไทยว่าระงับสินเชื่อดาต้าเซ็นเตอร์",
-   "url": "https://www.bangkokbiznews.com/finance/stock/1262889",
-   "check": "Check Bank of Thailand or bank statements and Thai data-centre lender disclosures before assuming any Thai exposure."
+   "en": "Claim: SET would fall further if oil breaks USD 97/bbl and recover near USD 90. This is a conditional broker forecast for 3 Dec, not a fact; support/resistance levels are the broker's opinion.",
+   "th": "ข้ออ้าง: SET จะลงต่อถ้าน้ำมันทะลุ 97 ดอลลาร์/บาร์เรล และฟื้นถ้าลงมาใกล้ 90 ดอลลาร์ เป็นการคาดการณ์แบบมีเงื่อนไขของโบรกเกอร์สำหรับวันที่ 3 ธ.ค. ไม่ใช่ข้อเท็จจริง แนวรับแนวต้านเป็นความเห็นของโบรกเกอร์",
+   "url": "https://www.kaohoon.com/breakingnews/886548",
+   "check": "Compare with the actual 3 Dec close and oil price."
   }
  ],
- "lesson": "A single-source report from anonymous sources can move prices before anyone confirms it; separate what the rule says (published, dated) from what a newspaper says companies will do, and check whether the price move is big enough to matter for credit."
+ "lesson": "A one-day market fall is usually explained after the fact; separate the measured numbers (index, baht, flows) from the reason a single analyst gives, and treat 'the market is pricing in a hike' as an expectation, not a decision."
 }
