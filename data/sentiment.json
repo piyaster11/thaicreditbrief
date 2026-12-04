@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-03 08:00 (Bangkok, UTC+7)",
+ "updated": "2026-12-04 07:44 (Bangkok, UTC+7)",
  "company": "SET / market",
- "story": "SET fell 0.71% on 2 Dec 2026: is it oil and Fed-hike fear, and does the 'Fed will hike next week' call hold?",
- "story_th": "SET ร่วง 0.71% วันที่ 2 ธ.ค. 69: เกิดจากน้ำมันและความกังวลเฟดขึ้นดอกเบี้ยจริงหรือไม่ และ 'เฟดจะขึ้นดอกเบี้ยสัปดาห์หน้า' ยืนยันได้แค่ไหน?",
+ "story": "SET jumped 1.37% on 3 Dec 2026: is it DELTA, TISA and easing chip worries, and will CPALL sales really turn positive?",
+ "story_th": "SET พุ่ง 1.37% วันที่ 3 ธ.ค. 69: เกิดจาก DELTA, TISA และความกังวลเรื่องชิปที่คลี่คลายจริงหรือไม่ และยอดขาย CPALL จะพลิกเป็นบวกจริงหรือ?",
  "verified": [
   {
-   "en": "Market data: SET closed at 1,457.04, -10.47 points (-0.71%), value THB 71,198.40m, range 1,452.71-1,465.89 on 2 Dec; this is exchange data reported by Kaohoon and Infoquest.",
-   "th": "ข้อมูลตลาด: SET ปิด 1,457.04 จุด -10.47 จุด (-0.71%) มูลค่า 71,198.40 ล้านบาท กรอบ 1,452.71-1,465.89 วันที่ 2 ธ.ค. เป็นข้อมูลตลาดที่ข่าวหุ้นและอินโฟเควสท์รายงานตรงกัน",
-   "url": "https://www.kaohoon.com/breakingnews/886548",
-   "src": "Kaohoon; Infoquest"
+   "en": "Market data: SET closed at 1,477.07, +20.03 points (+1.37%), value THB 76,772.26m, range 1,464.82-1,481.73 on 3 Dec; Kaohoon, Bangkok Biz News and TNN all report the same figures.",
+   "th": "ข้อมูลตลาด: SET ปิด 1,477.07 จุด +20.03 จุด (+1.37%) มูลค่า 76,772.26 ล้านบาท กรอบ 1,464.82-1,481.73 วันที่ 3 ธ.ค. ข่าวหุ้น กรุงเทพธุรกิจ และทีเอ็นเอ็นรายงานตัวเลขตรงกัน",
+   "url": "https://www.kaohoon.com/summary/886921",
+   "src": "Kaohoon; Bangkok Biz News; TNN"
   },
   {
-   "en": "Baht and flows: USD/THB closed at 34.09 (open 33.94-33.96; day range 33.80-34.09) and foreigners were net sellers of THB 3,343.62m on the day, per Infoquest's market wrap.",
-   "th": "บาทและเงินทุน: USD/THB ปิด 34.09 (เปิด 33.94-33.96 กรอบ 33.80-34.09) และต่างชาติขายสุทธิ 3,343.62 ล้านบาท ตามสรุปตลาดของอินโฟเควสท์",
-   "url": "https://www.infoquest.co.th/2026/688922",
-   "src": "Infoquest"
+   "en": "Top movers: DELTA closed at THB 191.00 (+16.00, +9.14%) on THB 7,918.63m value, the most-traded stock; CPALL closed THB 50.00 (-1.48%) on THB 4,340.05m; 289 stocks rose, 159 fell, 203 unchanged (TNN, quoting SET data).",
+   "th": "หุ้นเด่น: DELTA ปิด 191.00 บาท (+16.00, +9.14%) มูลค่า 7,918.63 ล้านบาท สูงสุดของตลาด CPALL ปิด 50.00 บาท (-1.48%) มูลค่า 4,340.05 ล้านบาท หุ้นขึ้น 289 ลง 159 ไม่เปลี่ยน 203 (ทีเอ็นเอ็น อ้างข้อมูล SET)",
+   "url": "https://www.tnnthailand.com/wealth/investment/254064/",
+   "src": "TNN"
   },
   {
-   "en": "Sentiment data: BOT's November business sentiment index was 47.6, up from 45.2 in October (as quoted by Infoquest); the main October releases from BOT (30 Nov) show headline inflation rising on energy and fresh food.",
-   "th": "ข้อมูลความเชื่อมั่น: ดัชนีความเชื่อมั่นทางธุรกิจ ธปท. เดือน พ.ย. อยู่ที่ 47.6 จาก 45.2 ในเดือน ต.ค. (อ้างจากอินโฟเควสท์) และข่าว ธปท. 30 พ.ย. ระบุเงินเฟ้อทั่วไปเพิ่มจากพลังงานและอาหารสด",
-   "url": "https://www.bot.or.th/th/news-and-media/news/news-20261130.html",
-   "src": "Infoquest; Bank of Thailand"
+   "en": "Baht: USD/THB closed at 33.93 on 3 Dec, stronger than the 34.04 open and the 34.09 close on 2 Dec (Infoquest headline on RYT9). Last week's forecast that SET would 'recover if oil nears USD 90' was not tested: Brent was about USD 95.70 on the morning of 3 Dec (Thansettakij), yet SET still rose.",
+   "th": "บาท: USD/THB ปิด 33.93 วันที่ 3 ธ.ค. แข็งกว่าช่วงเปิด 34.04 และระดับปิด 34.09 ของวันที่ 2 ธ.ค. (พาดหัวอินโฟเควสท์ใน RYT9) คำคาดการณ์ว่า SET จะฟื้นถ้าน้ำมันลงใกล้ 90 ดอลลาร์ ไม่ได้ถูกทดสอบ: Brent ราว 95.70 ดอลลาร์เมื่อเช้า 3 ธ.ค. (ฐานเศรษฐกิจ) แต่ SET ก็ยังขึ้น",
+   "url": "https://www.ryt9.com/stock-latest",
+   "src": "Infoquest via RYT9; Thansettakij"
   }
  ],
  "unverified": [
   {
-   "en": "Claim: the SET fall was caused by oil and bond yields. This is one broker's reading (FSS International via Kaohoon) of a day when sell-offs were spread across electronics, banks and transport; it is not a measured attribution, and the Houthi/Hormuz reports are cited second-hand, not confirmed on a primary page.",
-   "th": "ข้ออ้าง: SET ลงเพราะน้ำมันและบอนด์ยีลด์ เป็นการอธิบายของนักวิเคราะห์รายเดียว (เอฟเอสเอส ผ่านข่าวหุ้น) ในวันที่แรงขายกระจายหลายกลุ่ม ไม่ใช่การวัดสาเหตุ และข่าวฮูตี/ฮอร์มุซอ้างผ่านสื่อ ไม่ได้ยืนยันจากต้นทาง",
-   "url": "https://www.kaohoon.com/breakingnews/886548",
-   "check": "Check Brent and US Treasury yield moves on 2 Dec against SET sector moves; check the primary news reports."
+   "en": "Claim: the rally was driven by DELTA, easing chip-import/NVIDIA worries and the TISA scheme. These are broker views (Kasikorn Securities, Ira Securities); DELTA alone was +9.14% and heavily weighted, and the pages give no measured contribution of each factor.",
+   "th": "ข้ออ้าง: ตลาดขึ้นเพราะ DELTA ความกังวลเรื่องการนำเข้าชิป/NVIDIA คลี่คลาย และ TISA เป็นความเห็นของโบรกเกอร์ (กสิกรไทย ไอร่า) DELTA ตัวเดียวขึ้น 9.14% และมีน้ำหนักมาก แต่หน้าข่าวไม่ได้วัดผลของแต่ละปัจจัย",
+   "url": "https://www.bangkokbiznews.com/finance/stock/1263476",
+   "check": "Check SET index contribution by stock and the primary news on chip imports; check Ministry of Finance on TISA timing."
   },
   {
-   "en": "Claim: the Fed will hike at its meeting next week. The Bangkok Bank dealer only said the market 'began pricing in' a hike; the Fed has not decided, and the page opened gives no probability.",
-   "th": "ข้ออ้าง: เฟดจะขึ้นดอกเบี้ยในการประชุมสัปดาห์หน้า นักบริหารเงินธนาคารกรุงเทพกล่าวเพียงว่าตลาด 'เริ่ม price-in' การขึ้นดอกเบี้ย เฟดยังไม่ได้ตัดสินใจ และหน้าที่เปิดดูไม่มีตัวเลขความน่าจะเป็น",
-   "url": "https://www.infoquest.co.th/2026/688922",
-   "check": "Check CME FedWatch and the Fed's own statement after the meeting."
+   "en": "Claim: CPALL same-store sales will turn to about +2-3% growth in 1H27 and domestic-consumption names will gain as the co-payment scheme ends. This is one broker's forecast; CPALL itself fell 1.48% on the day and no company guidance was opened.",
+   "th": "ข้ออ้าง: ยอดขายสาขาเดิม CPALL จะโตราว 2-3% ในครึ่งแรกปี 70 และหุ้นบริโภคในประเทศจะได้ประโยชน์เมื่อคนละครึ่งสิ้นสุด เป็นประมาณการของโบรกเกอร์รายเดียว CPALL เองลง 1.48% ในวันนั้น และไม่ได้เปิดดูแนวทางจากบริษัท",
+   "url": "https://www.bangkokbiznews.com/finance/stock/1263476",
+   "check": "Check CPALL's quarterly SSSG disclosure and management guidance."
   },
   {
-   "en": "Claim: SET would fall further if oil breaks USD 97/bbl and recover near USD 90. This is a conditional broker forecast for 3 Dec, not a fact; support/resistance levels are the broker's opinion.",
-   "th": "ข้ออ้าง: SET จะลงต่อถ้าน้ำมันทะลุ 97 ดอลลาร์/บาร์เรล และฟื้นถ้าลงมาใกล้ 90 ดอลลาร์ เป็นการคาดการณ์แบบมีเงื่อนไขของโบรกเกอร์สำหรับวันที่ 3 ธ.ค. ไม่ใช่ข้อเท็จจริง แนวรับแนวต้านเป็นความเห็นของโบรกเกอร์",
-   "url": "https://www.kaohoon.com/breakingnews/886548",
-   "check": "Compare with the actual 3 Dec close and oil price."
+   "en": "Claim: SET support 1,465-1,475 and resistance 1,482-1,492, with limited upside before US payrolls and FOMC. Levels are analysts' opinions and the Fed outcome is unknown.",
+   "th": "ข้ออ้าง: แนวรับ SET 1,465-1,475 แนวต้าน 1,482-1,492 และอัปไซด์จำกัดก่อนตัวเลขจ้างงานสหรัฐฯ และ FOMC เป็นความเห็นของนักวิเคราะห์ และยังไม่ทราบผลเฟด",
+   "url": "https://www.tnnthailand.com/wealth/investment/254064/",
+   "check": "Compare with the actual 4 Dec close and US payrolls."
   }
  ],
- "lesson": "A one-day market fall is usually explained after the fact; separate the measured numbers (index, baht, flows) from the reason a single analyst gives, and treat 'the market is pricing in a hike' as an expectation, not a decision."
+ "lesson": "When one stock (here DELTA, +9%) leads a market rise, broker explanations of 'why' blend the measured move with opinion; separate index and price data from the reasons, and treat sales forecasts as forecasts."
 }
