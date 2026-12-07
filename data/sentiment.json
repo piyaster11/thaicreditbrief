@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-04 07:44 (Bangkok, UTC+7)",
+ "updated": "2026-12-07 08:05 (Bangkok, UTC+7)",
  "company": "SET / market",
- "story": "SET jumped 1.37% on 3 Dec 2026: is it DELTA, TISA and easing chip worries, and will CPALL sales really turn positive?",
- "story_th": "SET พุ่ง 1.37% วันที่ 3 ธ.ค. 69: เกิดจาก DELTA, TISA และความกังวลเรื่องชิปที่คลี่คลายจริงหรือไม่ และยอดขาย CPALL จะพลิกเป็นบวกจริงหรือ?",
+ "story": "SET fell 0.67% on 4 Dec 2026: was it really the OpenAI revenue report, and are CPALL and BDMS truly 'defensive'?",
+ "story_th": "SET ร่วง 0.67% วันที่ 4 ธ.ค. 69: เกิดจากข่าวรายได้ OpenAI จริงหรือไม่ และ CPALL กับ BDMS เป็นหุ้นตั้งรับจริงหรือ?",
  "verified": [
   {
-   "en": "Market data: SET closed at 1,477.07, +20.03 points (+1.37%), value THB 76,772.26m, range 1,464.82-1,481.73 on 3 Dec; Kaohoon, Bangkok Biz News and TNN all report the same figures.",
-   "th": "ข้อมูลตลาด: SET ปิด 1,477.07 จุด +20.03 จุด (+1.37%) มูลค่า 76,772.26 ล้านบาท กรอบ 1,464.82-1,481.73 วันที่ 3 ธ.ค. ข่าวหุ้น กรุงเทพธุรกิจ และทีเอ็นเอ็นรายงานตัวเลขตรงกัน",
-   "url": "https://www.kaohoon.com/summary/886921",
-   "src": "Kaohoon; Bangkok Biz News; TNN"
+   "en": "Market data: SET closed at 1,467.22, -9.85 points (-0.67%), value THB 44,078.82m, range 1,463.28-1,476.20 on 4 Dec; Infoquest and Kaohoon report the same figures.",
+   "th": "ข้อมูลตลาด: SET ปิด 1,467.22 จุด -9.85 จุด (-0.67%) มูลค่า 44,078.82 ล้านบาท กรอบ 1,463.28-1,476.20 วันที่ 4 ธ.ค. อินโฟเควสท์และข่าวหุ้นรายงานตัวเลขตรงกัน",
+   "url": "https://www.kaohoon.com/breakingnews/887224",
+   "src": "Kaohoon; Infoquest"
   },
   {
-   "en": "Top movers: DELTA closed at THB 191.00 (+16.00, +9.14%) on THB 7,918.63m value, the most-traded stock; CPALL closed THB 50.00 (-1.48%) on THB 4,340.05m; 289 stocks rose, 159 fell, 203 unchanged (TNN, quoting SET data).",
-   "th": "หุ้นเด่น: DELTA ปิด 191.00 บาท (+16.00, +9.14%) มูลค่า 7,918.63 ล้านบาท สูงสุดของตลาด CPALL ปิด 50.00 บาท (-1.48%) มูลค่า 4,340.05 ล้านบาท หุ้นขึ้น 289 ลง 159 ไม่เปลี่ยน 203 (ทีเอ็นเอ็น อ้างข้อมูล SET)",
-   "url": "https://www.tnnthailand.com/wealth/investment/254064/",
-   "src": "TNN"
+   "en": "Top movers: DELTA closed THB 183.00 (-8.00, -4.19%) on THB 5,472.47m value, the most traded; TTB THB 2.58 (-2.27%); CPALL THB 51.00 (+2.00%) on THB 1,609.95m (Bangkok Biz News, SET data).",
+   "th": "หุ้นเด่น: DELTA ปิด 183.00 บาท (-8.00, -4.19%) มูลค่า 5,472.47 ล้านบาท สูงสุดของตลาด TTB 2.58 บาท (-2.27%) CPALL 51.00 บาท (+2.00%) มูลค่า 1,609.95 ล้านบาท (กรุงเทพธุรกิจ อ้างข้อมูล SET)",
+   "url": "https://www.bangkokbiznews.com/finance/stock/1263624",
+   "src": "Bangkok Biz News"
   },
   {
-   "en": "Baht: USD/THB closed at 33.93 on 3 Dec, stronger than the 34.04 open and the 34.09 close on 2 Dec (Infoquest headline on RYT9). The broker forecast of 2 Dec that SET would 'recover if oil nears USD 90' was not tested: Brent was about USD 95.70 on the morning of 3 Dec (Thansettakij), yet SET still rose.",
-   "th": "บาท: USD/THB ปิด 33.93 วันที่ 3 ธ.ค. แข็งกว่าช่วงเปิด 34.04 และระดับปิด 34.09 ของวันที่ 2 ธ.ค. (พาดหัวอินโฟเควสท์ใน RYT9) คำคาดการณ์ของโบรกเกอร์เมื่อ 2 ธ.ค. ว่า SET จะฟื้นถ้าน้ำมันลงใกล้ 90 ดอลลาร์ ไม่ได้ถูกทดสอบ: Brent ราว 95.70 ดอลลาร์เมื่อเช้า 3 ธ.ค. (ฐานเศรษฐกิจ) แต่ SET ก็ยังขึ้น",
-   "url": "https://www.ryt9.com/stock-latest",
-   "src": "Infoquest via RYT9; Thansettakij"
+   "en": "The trigger event exists: the WSJ reported OpenAI ended Nov with about USD 50bn annualised revenue, nearly 20% below its internal Q4 target (CNBC); chip and neocloud stocks fell sharply in the US on 4 Dec (Nasdaq -2.37%). OpenAI says broader trend lines remain strong and the report relies on unnamed sources.",
+   "th": "เหตุการณ์ที่เป็นชนวนมีจริง: WSJ รายงานว่า OpenAI จบเดือน พ.ย. ด้วยรายได้ต่อปีราว 5 หมื่นล้านดอลลาร์ ต่ำกว่าเป้าภายในไตรมาส 4 เกือบ 20% (CNBC) หุ้นชิปและ neocloud สหรัฐฯ ร่วงแรงวันที่ 4 ธ.ค. (Nasdaq -2.37%) OpenAI ระบุว่าแนวโน้มโดยรวมยังแข็งแกร่ง และรายงานอ้างแหล่งข่าวไม่ระบุชื่อ",
+   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+   "src": "CNBC"
   }
  ],
  "unverified": [
   {
-   "en": "Claim: the rally was driven by DELTA, easing chip-import/NVIDIA worries and the TISA scheme. These are broker views (Kasikorn Securities, Ira Securities); DELTA alone was +9.14% and heavily weighted, and the pages give no measured contribution of each factor.",
-   "th": "ข้ออ้าง: ตลาดขึ้นเพราะ DELTA ความกังวลเรื่องการนำเข้าชิป/NVIDIA คลี่คลาย และ TISA เป็นความเห็นของโบรกเกอร์ (กสิกรไทย ไอร่า) DELTA ตัวเดียวขึ้น 9.14% และมีน้ำหนักมาก แต่หน้าข่าวไม่ได้วัดผลของแต่ละปัจจัย",
-   "url": "https://www.bangkokbiznews.com/finance/stock/1263476",
-   "check": "Check SET index contribution by stock and the primary news on chip imports; check Ministry of Finance on TISA timing."
+   "en": "Claim: Thai stocks fell mainly because of AI-bubble worries from the OpenAI report. This is the view of analysts at Pi Securities and CGS International; DELTA's -4.19% and TTB's -2.27% (ING stake sale) were big drags, and the pages give no measured contribution of each factor.",
+   "th": "ข้ออ้าง: หุ้นไทยลงหลักๆ เพราะความกังวลฟองสบู่ AI จากข่าว OpenAI เป็นความเห็นของนักวิเคราะห์ บล.พาย และ บล.ซีจีเอส DELTA -4.19% และ TTB -2.27% (ING ขายหุ้น) ฉุดตลาดหนัก และหน้าข่าวไม่ได้ระบุสัดส่วนผลกระทบของแต่ละปัจจัย",
+   "url": "https://www.infoquest.co.th/2026/690189",
+   "check": "Compare the SET index-weight contribution of DELTA and TTB with the 9.85-point fall."
   },
   {
-   "en": "Claim: CPALL same-store sales will turn to about +2-3% growth in 1H27 and domestic-consumption names will gain as the co-payment scheme ends. This is one broker's forecast; CPALL itself fell 1.48% on the day and no company guidance was opened.",
-   "th": "ข้ออ้าง: ยอดขายสาขาเดิม CPALL จะโตราว 2-3% ในครึ่งแรกปี 70 และหุ้นบริโภคในประเทศจะได้ประโยชน์เมื่อคนละครึ่งสิ้นสุด เป็นประมาณการของโบรกเกอร์รายเดียว CPALL เองลง 1.48% ในวันนั้น และไม่ได้เปิดดูแนวทางจากบริษัท",
-   "url": "https://www.bangkokbiznews.com/finance/stock/1263476",
-   "check": "Check CPALL's quarterly SSSG disclosure and management guidance."
+   "en": "Claim: CPALL, BJC and BDMS are defensive and likely to beat the market. This is one broker's view; only CPALL's +2.00% on 4 Dec was seen, BDMS's move was not checked, and no company guidance was opened.",
+   "th": "ข้ออ้าง: CPALL, BJC และ BDMS เป็นหุ้นตั้งรับและน่าจะชนะตลาด เป็นความเห็นของโบรกเกอร์รายเดียว เห็นเพียง CPALL +2.00% วันที่ 4 ธ.ค. ส่วน BDMS ไม่ได้ตรวจ และไม่ได้เปิดดูแนวทางจากบริษัท",
+   "url": "https://www.bangkokbiznews.com/finance/stock/1263624",
+   "check": "Check BDMS's 4 Dec price on SET and the companies' latest quarterly results."
   },
   {
-   "en": "Claim: SET support 1,465-1,475 and resistance 1,482-1,492, with limited upside before US payrolls and FOMC. Levels are analysts' opinions and the Fed outcome is unknown.",
-   "th": "ข้ออ้าง: แนวรับ SET 1,465-1,475 แนวต้าน 1,482-1,492 และอัปไซด์จำกัดก่อนตัวเลขจ้างงานสหรัฐฯ และ FOMC เป็นความเห็นของนักวิเคราะห์ และยังไม่ทราบผลเฟด",
-   "url": "https://www.tnnthailand.com/wealth/investment/254064/",
-   "check": "Compare with the actual 4 Dec close and US payrolls."
+   "en": "Claim: a Fed hike of 0.25% next week is expected and would help risk assets recover; CPI may come in below forecast. After the weak payrolls (-6,000), economists are split on whether a hike is still warranted (CNBC), and the Fed outcome and US CPI are unknown.",
+   "th": "ข้ออ้าง: ตลาดคาดเฟดขึ้นดอกเบี้ย 0.25% สัปดาห์หน้า และจะช่วยให้สินทรัพย์เสี่ยงฟื้น CPI อาจต่ำกว่าคาด หลังตัวเลขจ้างงานอ่อน (-6,000) นักเศรษฐศาสตร์เห็นต่างว่ายังควรขึ้นหรือไม่ (CNBC) และยังไม่ทราบผลเฟดและ CPI สหรัฐฯ",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "check": "Check the FOMC decision on 9 Dec and US CPI release."
   }
  ],
- "lesson": "When one stock (here DELTA, +9%) leads a market rise, broker explanations of 'why' blend the measured move with opinion; separate index and price data from the reasons, and treat sales forecasts as forecasts."
+ "lesson": "A market move often has one headline cause in the news, but the data usually show several (here DELTA, TTB and global tech); keep measured prices separate from analysts' reasons, and treat 'defensive stock' calls and rate forecasts as opinions until results arrive."
 }
