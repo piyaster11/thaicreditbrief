@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-07 08:05 (Bangkok, UTC+7)",
- "company": "SET / market",
- "story": "SET fell 0.67% on 4 Dec 2026: was it really the OpenAI revenue report, and are CPALL and BDMS truly 'defensive'?",
- "story_th": "SET ร่วง 0.67% วันที่ 4 ธ.ค. 69: เกิดจากข่าวรายได้ OpenAI จริงหรือไม่ และ CPALL กับ BDMS เป็นหุ้นตั้งรับจริงหรือ?",
+ "updated": "2026-12-08 07:49 (Bangkok, UTC+7)",
+ "company": "DELTA / SET",
+ "story": "Delta Taiwan hit limit-down (-10%) on 7 Dec 2026 while SET was shut: will Thai DELTA follow at today's open, and is the AI export probe the cause?",
+ "story_th": "หุ้นเดลต้าไต้หวันดิ่งชนฟลอร์ (-10%) วันที่ 7 ธ.ค. 69 ขณะที่ SET ปิดทำการ: DELTA ไทยจะร่วงตามในการเปิดวันนี้หรือไม่ และเกิดจากปมตรวจสอบการส่งออก AI จริงหรือ?",
  "verified": [
   {
-   "en": "Market data: SET closed at 1,467.22, -9.85 points (-0.67%), value THB 44,078.82m, range 1,463.28-1,476.20 on 4 Dec; Infoquest and Kaohoon report the same figures.",
-   "th": "ข้อมูลตลาด: SET ปิด 1,467.22 จุด -9.85 จุด (-0.67%) มูลค่า 44,078.82 ล้านบาท กรอบ 1,463.28-1,476.20 วันที่ 4 ธ.ค. อินโฟเควสท์และข่าวหุ้นรายงานตัวเลขตรงกัน",
-   "url": "https://www.kaohoon.com/breakingnews/887224",
-   "src": "Kaohoon; Infoquest"
+   "en": "Taiwan price: Delta Electronics (2308), parent of DELTA Thailand, closed Mon 7 Dec at NT$1,080, down NT$120 (-10%), the daily limit down; Kaohoon and Prachachat report the same figures. The Taiwan Weighted index fell 5.07%, TSMC -5.31%, Hon Hai -4.04%.",
+   "th": "ราคาในไต้หวัน: หุ้น Delta Electronics (2308) บริษัทแม่ของ DELTA ไทย ปิดวันจันทร์ 7 ธ.ค. ที่ 1,080 ดอลลาร์ไต้หวัน ลดลง 120 ดอลลาร์ไต้หวัน (-10%) ชนระดับต่ำสุดของวัน ข่าวหุ้นและประชาชาติธุรกิจรายงานตัวเลขตรงกัน ดัชนี Taiwan Weighted ลด 5.07% TSMC -5.31% Hon Hai -4.04%",
+   "url": "https://www.prachachat.net/finance/news-2107947",
+   "src": "Prachachat; Kaohoon"
   },
   {
-   "en": "Top movers: DELTA closed THB 183.00 (-8.00, -4.19%) on THB 5,472.47m value, the most traded; TTB THB 2.58 (-2.27%); CPALL THB 51.00 (+2.00%) on THB 1,609.95m (Bangkok Biz News, SET data).",
-   "th": "หุ้นเด่น: DELTA ปิด 183.00 บาท (-8.00, -4.19%) มูลค่า 5,472.47 ล้านบาท สูงสุดของตลาด TTB 2.58 บาท (-2.27%) CPALL 51.00 บาท (+2.00%) มูลค่า 1,609.95 ล้านบาท (กรุงเทพธุรกิจ อ้างข้อมูล SET)",
-   "url": "https://www.bangkokbiznews.com/finance/stock/1263624",
-   "src": "Bangkok Biz News"
+   "en": "Thai market closed: SET did not trade on Mon 7 Dec (holiday); DELTA Thailand last closed at THB 183 and SET at 1,467.22 on Fri 4 Dec. Over the two sessions before, the two Delta stocks moved the same way: 3 Dec Taiwan +9.78% / Thai +9.14%; 4 Dec Taiwan -2.83% / Thai -4.19% (Kaohoon, citing InnovestX).",
+   "th": "ตลาดไทยปิด: SET ไม่มีการซื้อขายวันจันทร์ 7 ธ.ค. (วันหยุด) DELTA ไทยปิดล่าสุด 183 บาท และ SET 1,467.22 จุด เมื่อวันศุกร์ 4 ธ.ค. ใน 2 วันทำการก่อนหน้า หุ้นเดลต้าทั้งสองตลาดเคลื่อนไหวทิศทางเดียวกัน: 3 ธ.ค. ไต้หวัน +9.78% / ไทย +9.14%; 4 ธ.ค. ไต้หวัน -2.83% / ไทย -4.19% (ข่าวหุ้น อ้าง บล.อินโนเวสท์ เอกซ์)",
+   "url": "https://www.kaohoon.com/news/887453",
+   "src": "Kaohoon; POEMS"
   },
   {
-   "en": "The trigger event exists: the WSJ reported OpenAI ended Nov with about USD 50bn annualised revenue, nearly 20% below its internal Q4 target (CNBC); chip and neocloud stocks fell sharply in the US on 4 Dec (Nasdaq -2.37%). OpenAI says broader trend lines remain strong and the report relies on unnamed sources.",
-   "th": "เหตุการณ์ที่เป็นชนวนมีจริง: WSJ รายงานว่า OpenAI จบเดือน พ.ย. ด้วยรายได้ต่อปีราว 5 หมื่นล้านดอลลาร์ ต่ำกว่าเป้าภายในไตรมาส 4 เกือบ 20% (CNBC) หุ้นชิปและ neocloud สหรัฐฯ ร่วงแรงวันที่ 4 ธ.ค. (Nasdaq -2.37%) OpenAI ระบุว่าแนวโน้มโดยรวมยังแข็งแกร่ง และรายงานอ้างแหล่งข่าวไม่ระบุชื่อ",
-   "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-   "src": "CNBC"
+   "en": "The trigger event is reported, not proven: Kaohoon says Nvidia disclosed in an SEC filing on 4 Dec that it is reviewing certain controlled shipments in Taiwan for possible US export-control breaches, and that Taiwan's economy ministry is coordinating with US authorities on possible rerouting of high-end AI servers to China via third countries. The Nvidia filing itself was not opened.",
+   "th": "เหตุการณ์ที่เป็นชนวนเป็นข้อมูลที่สื่อรายงาน ยังไม่ได้ตรวจกับต้นฉบับ: ข่าวหุ้นระบุว่า Nvidia เปิดเผยผ่านเอกสารที่ยื่นต่อ SEC เมื่อ 4 ธ.ค. ว่าอยู่ระหว่างทบทวนการจัดส่งสินค้าควบคุมบางรายการในไต้หวันว่าอาจละเมิดมาตรการควบคุมการส่งออกของสหรัฐฯ และกระทรวงเศรษฐกิจไต้หวันประสานทางการสหรัฐฯ ตรวจสอบการส่งต่อเซิร์ฟเวอร์ AI ไปจีนผ่านประเทศที่สาม ไม่ได้เปิดดูเอกสารของ Nvidia เอง",
+   "url": "https://www.kaohoon.com/news/887453",
+   "src": "Kaohoon"
   }
  ],
  "unverified": [
   {
-   "en": "Claim: Thai stocks fell mainly because of AI-bubble worries from the OpenAI report. This is the view of analysts at Pi Securities and CGS International; DELTA's -4.19% and TTB's -2.27% (ING stake sale) were big drags, and the pages give no measured contribution of each factor.",
-   "th": "ข้ออ้าง: หุ้นไทยลงหลักๆ เพราะความกังวลฟองสบู่ AI จากข่าว OpenAI เป็นความเห็นของนักวิเคราะห์ บล.พาย และ บล.ซีจีเอส DELTA -4.19% และ TTB -2.27% (ING ขายหุ้น) ฉุดตลาดหนัก และหน้าข่าวไม่ได้ระบุสัดส่วนผลกระทบของแต่ละปัจจัย",
-   "url": "https://www.infoquest.co.th/2026/690189",
-   "check": "Compare the SET index-weight contribution of DELTA and TTB with the 9.85-point fall."
+   "en": "Claim: selling will spill over to Thai DELTA and drag SET at the 8 Dec open. This is InnovestX's concern; Thai DELTA has not traded since 4 Dec, so there is no result yet. Past co-movement was in the same direction but not the same size (Thai -4.19% vs Taiwan -2.83% on 4 Dec).",
+   "th": "ข้ออ้าง: แรงขายจะลามสู่ DELTA ไทยและฉุด SET ในการเปิดวันที่ 8 ธ.ค. เป็นความกังวลของ บล.อินโนเวสท์ เอกซ์ DELTA ไทยยังไม่มีการซื้อขายตั้งแต่ 4 ธ.ค. จึงยังไม่มีผล การเคลื่อนไหวที่ผ่านมาเป็นทิศทางเดียวกันแต่ขนาดไม่เท่ากัน (ไทย -4.19% เทียบไต้หวัน -2.83% วันที่ 4 ธ.ค.)",
+   "url": "https://www.prachachat.net/finance/news-2107947",
+   "check": "Check DELTA Thailand's and SET's close on 8 Dec."
   },
   {
-   "en": "Claim: CPALL, BJC and BDMS are defensive and likely to beat the market. This is one broker's view; only CPALL's +2.00% on 4 Dec was seen, BDMS's move was not checked, and no company guidance was opened.",
-   "th": "ข้ออ้าง: CPALL, BJC และ BDMS เป็นหุ้นตั้งรับและน่าจะชนะตลาด เป็นความเห็นของโบรกเกอร์รายเดียว เห็นเพียง CPALL +2.00% วันที่ 4 ธ.ค. ส่วน BDMS ไม่ได้ตรวจ และไม่ได้เปิดดูแนวทางจากบริษัท",
-   "url": "https://www.bangkokbiznews.com/finance/stock/1263624",
-   "check": "Check BDMS's 4 Dec price on SET and the companies' latest quarterly results."
+   "en": "Claim: the Taiwan tech selloff is driven by the AI export-control probe. News reports list it as a key pressure alongside general AI-growth worries and TrendForce cutting its 2027 global AI server shipment growth forecast to nearly 30% from 36% (Kaohoon). No measured contribution of each factor is given.",
+   "th": "ข้ออ้าง: แรงขายหุ้นเทคไต้หวันเกิดจากปมตรวจสอบการควบคุมการส่งออก AI ข่าวระบุว่าเป็นปัจจัยกดดันสำคัญ ร่วมกับความกังวลการเติบโตของ AI และการที่ TrendForce ปรับลดคาดการณ์การเติบโตของยอดส่งมอบเซิร์ฟเวอร์ AI ทั่วโลกปี 2570 เหลือเกือบ 30% จาก 36% (ข่าวหุ้น) ไม่มีการวัดสัดส่วนของแต่ละปัจจัย",
+   "url": "https://www.kaohoon.com/news/887453",
+   "check": "Check official statements from Nvidia, Taiwan's Ministry of Economic Affairs or US authorities on the probe."
   },
   {
-   "en": "Claim: a Fed hike of 0.25% next week is expected and would help risk assets recover; CPI may come in below forecast. After the weak payrolls (-6,000), economists are split on whether a hike is still warranted (CNBC), and the Fed outcome and US CPI are unknown.",
-   "th": "ข้ออ้าง: ตลาดคาดเฟดขึ้นดอกเบี้ย 0.25% สัปดาห์หน้า และจะช่วยให้สินทรัพย์เสี่ยงฟื้น CPI อาจต่ำกว่าคาด หลังตัวเลขจ้างงานอ่อน (-6,000) นักเศรษฐศาสตร์เห็นต่างว่ายังควรขึ้นหรือไม่ (CNBC) และยังไม่ทราบผลเฟดและ CPI สหรัฐฯ",
-   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-   "check": "Check the FOMC decision on 9 Dec and US CPI release."
+   "en": "Claim: worries about AI demand are lasting. TrendForce's cut is a research forecast, and US tech kept falling on Monday (Nasdaq -1.49%; Nvidia -5.7%, Reuters), but the Fed decision on 9 Dec is still unknown.",
+   "th": "ข้ออ้าง: ความกังวลต่อความต้องการ AI จะยืดเยื้อ การปรับลดของ TrendForce เป็นประมาณการของบริษัทวิจัย และหุ้นเทคสหรัฐฯ ยังลดต่อวันจันทร์ (Nasdaq -1.49%; Nvidia -5.7% ตามรอยเตอร์) แต่ยังไม่ทราบผลประชุมเฟดวันที่ 9 ธ.ค.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+   "check": "Check the FOMC decision on 9 Dec and later AI server shipment data."
   }
  ],
- "lesson": "A market move often has one headline cause in the news, but the data usually show several (here DELTA, TTB and global tech); keep measured prices separate from analysts' reasons, and treat 'defensive stock' calls and rate forecasts as opinions until results arrive."
+ "lesson": "When a foreign parent stock falls on a Thai holiday, the Thai share has not reacted yet; treat broker 'watch' calls as expectations, separate the reported price move from the story told about its cause, and wait for the Thai close before drawing a credit or market conclusion."
 }
