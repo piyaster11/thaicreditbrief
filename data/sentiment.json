@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-08 07:49 (Bangkok, UTC+7)",
- "company": "DELTA / SET",
- "story": "Delta Taiwan hit limit-down (-10%) on 7 Dec 2026 while SET was shut: will Thai DELTA follow at today's open, and is the AI export probe the cause?",
- "story_th": "หุ้นเดลต้าไต้หวันดิ่งชนฟลอร์ (-10%) วันที่ 7 ธ.ค. 69 ขณะที่ SET ปิดทำการ: DELTA ไทยจะร่วงตามในการเปิดวันนี้หรือไม่ และเกิดจากปมตรวจสอบการส่งออก AI จริงหรือ?",
+ "updated": "2026-12-09 07:43 (Bangkok, UTC+7)",
+ "company": "AOT",
+ "story": "After the 8 Dec 2026 no-confidence debate on AOT's duty-free concession amendment and the PSC rise: did AOT cut its concession income, and would cancelling the contract really cost more than THB 80bn?",
+ "story_th": "หลังการอภิปรายไม่ไว้วางใจวันที่ 8 ธ.ค. 69 เรื่องการแก้ไขสัญญาดิวตี้ฟรีของ AOT และการปรับขึ้นค่า PSC: AOT ลดรายได้จากสัมปทานหรือไม่ และหากยกเลิกสัญญาจะเสียหายกว่า 80,000 ล้านบาทจริงหรือ?",
  "verified": [
   {
-   "en": "Taiwan price: Delta Electronics (2308), parent of DELTA Thailand, closed Mon 7 Dec at NT$1,080, down NT$120 (-10%), the daily limit down; Kaohoon and Prachachat report the same figures. The Taiwan Weighted index fell 5.07%, TSMC -5.31%, Hon Hai -4.04%.",
-   "th": "ราคาในไต้หวัน: หุ้น Delta Electronics (2308) บริษัทแม่ของ DELTA ไทย ปิดวันจันทร์ 7 ธ.ค. ที่ 1,080 ดอลลาร์ไต้หวัน ลดลง 120 ดอลลาร์ไต้หวัน (-10%) ชนระดับต่ำสุดของวัน ข่าวหุ้นและประชาชาติธุรกิจรายงานตัวเลขตรงกัน ดัชนี Taiwan Weighted ลด 5.07% TSMC -5.31% Hon Hai -4.04%",
-   "url": "https://www.prachachat.net/finance/news-2107947",
-   "src": "Prachachat; Kaohoon"
+   "en": "AOT issued a clarification on 8 Dec 2026 saying some information presented in the no-confidence debate on the duty-free business and the PSC was incomplete and could affect its image and investor confidence (Thai PBS, reporting AOT's statement).",
+   "th": "AOT ออกคำชี้แจงเมื่อ 8 ธ.ค. 69 ว่าข้อมูลบางส่วนที่นำเสนอในการอภิปรายไม่ไว้วางใจเรื่องธุรกิจดิวตี้ฟรีและค่า PSC ไม่ครบถ้วน และอาจกระทบภาพลักษณ์และความเชื่อมั่นของนักลงทุน (ไทยพีบีเอส รายงานคำชี้แจงของ AOT)",
+   "url": "https://www.thaipbs.or.th/news/content/573946",
+   "src": "Thai PBS (AOT statement)"
   },
   {
-   "en": "Thai market closed: SET did not trade on Mon 7 Dec (holiday); DELTA Thailand last closed at THB 183 and SET at 1,467.22 on Fri 4 Dec. Over the two sessions before, the two Delta stocks moved the same way: 3 Dec Taiwan +9.78% / Thai +9.14%; 4 Dec Taiwan -2.83% / Thai -4.19% (Kaohoon, citing InnovestX).",
-   "th": "ตลาดไทยปิด: SET ไม่มีการซื้อขายวันจันทร์ 7 ธ.ค. (วันหยุด) DELTA ไทยปิดล่าสุด 183 บาท และ SET 1,467.22 จุด เมื่อวันศุกร์ 4 ธ.ค. ใน 2 วันทำการก่อนหน้า หุ้นเดลต้าทั้งสองตลาดเคลื่อนไหวทิศทางเดียวกัน: 3 ธ.ค. ไต้หวัน +9.78% / ไทย +9.14%; 4 ธ.ค. ไต้หวัน -2.83% / ไทย -4.19% (ข่าวหุ้น อ้าง บล.อินโนเวสท์ เอกซ์)",
-   "url": "https://www.kaohoon.com/news/887453",
-   "src": "Kaohoon; POEMS"
+   "en": "AOT says the duty-free business is not an activity that must follow the PPP Act 2019, so approval of its approach is within the AOT board's authority, and that two state-university advisers found amending the concession the option with the greatest benefit for the country and AOT (Thai PBS).",
+   "th": "AOT ระบุว่าธุรกิจดิวตี้ฟรีไม่เข้าข่ายกิจกรรมเกี่ยวเนื่องที่ต้องดำเนินการตาม พ.ร.บ.ร่วมลงทุนฯ 2562 การอนุมัติแนวทางจึงอยู่ในอำนาจของคณะกรรมการ AOT และที่ปรึกษาจากสถาบันการศึกษาของรัฐ 2 แห่งเห็นว่าการแก้ไขสัญญาสัมปทานเป็นแนวทางที่ให้ประโยชน์สูงสุดกับประเทศและ AOT (ไทยพีบีเอส)",
+   "url": "https://www.thaipbs.or.th/news/content/573946",
+   "src": "Thai PBS (AOT statement)"
   },
   {
-   "en": "The trigger event is reported, not proven: Kaohoon says Nvidia disclosed in an SEC filing on 4 Dec that it is reviewing certain controlled shipments in Taiwan for possible US export-control breaches, and that Taiwan's economy ministry is coordinating with US authorities on possible rerouting of high-end AI servers to China via third countries. The Nvidia filing itself was not opened.",
-   "th": "เหตุการณ์ที่เป็นชนวนเป็นข้อมูลที่สื่อรายงาน ยังไม่ได้ตรวจกับต้นฉบับ: ข่าวหุ้นระบุว่า Nvidia เปิดเผยผ่านเอกสารที่ยื่นต่อ SEC เมื่อ 4 ธ.ค. ว่าอยู่ระหว่างทบทวนการจัดส่งสินค้าควบคุมบางรายการในไต้หวันว่าอาจละเมิดมาตรการควบคุมการส่งออกของสหรัฐฯ และกระทรวงเศรษฐกิจไต้หวันประสานทางการสหรัฐฯ ตรวจสอบการส่งต่อเซิร์ฟเวอร์ AI ไปจีนผ่านประเทศที่สาม ไม่ได้เปิดดูเอกสารของ Nvidia เอง",
-   "url": "https://www.kaohoon.com/news/887453",
-   "src": "Kaohoon"
+   "en": "PSC: AOT says the international departure PSC change, effective 20 Jun 2026, was approved by the Civil Aviation Board under the dual-till principle and ICAO guidance, after about 19 years unchanged; the domestic passenger charge stays at THB 130 per person (Thai PBS, AOT statement).",
+   "th": "PSC: AOT ระบุว่าการปรับค่า PSC ขาออกระหว่างประเทศ ซึ่งมีผล 20 มิ.ย. 69 ได้รับอนุมัติจากคณะกรรมการการบินพลเรือน ตามหลัก Dual Till และแนวทาง ICAO หลังไม่ปรับมากว่า 19 ปี ส่วนค่าบริการผู้โดยสารภายในประเทศยังคง 130 บาทต่อคน (ไทยพีบีเอส คำชี้แจง AOT)",
+   "url": "https://www.thaipbs.or.th/news/content/573946",
+   "src": "Thai PBS (AOT statement)"
   }
  ],
  "unverified": [
   {
-   "en": "Claim: selling will spill over to Thai DELTA and drag SET at the 8 Dec open. This is InnovestX's concern; Thai DELTA has not traded since 4 Dec, so there is no result yet. Past co-movement was in the same direction but not the same size (Thai -4.19% vs Taiwan -2.83% on 4 Dec).",
-   "th": "ข้ออ้าง: แรงขายจะลามสู่ DELTA ไทยและฉุด SET ในการเปิดวันที่ 8 ธ.ค. เป็นความกังวลของ บล.อินโนเวสท์ เอกซ์ DELTA ไทยยังไม่มีการซื้อขายตั้งแต่ 4 ธ.ค. จึงยังไม่มีผล การเคลื่อนไหวที่ผ่านมาเป็นทิศทางเดียวกันแต่ขนาดไม่เท่ากัน (ไทย -4.19% เทียบไต้หวัน -2.83% วันที่ 4 ธ.ค.)",
-   "url": "https://www.prachachat.net/finance/news-2107947",
-   "check": "Check DELTA Thailand's and SET's close on 8 Dec."
+   "en": "Claim: AOT did not reduce its concession benefit. AOT president Paveena said the 4th amendment raised the minimum benefit from THB 233 to THB 371 per passenger and this 5th amendment returns it to the contract's original THB 233, with a guaranteed 5% rise each year (Thansettakij). So the minimum per passenger is lower than the 371 set in the previous amendment; whether that is a 'reduction' depends on the comparison point.",
+   "th": "ข้ออ้าง: AOT ไม่ได้ลดผลประโยชน์ตอบแทน นางสาวปวีณา กรรมการผู้อำนวยการใหญ่ AOT กล่าวว่าการแก้ไขครั้งที่ 4 ปรับค่าผลประโยชน์ตอบแทนขั้นต่ำจาก 233 เป็น 371 บาทต่อคน และครั้งที่ 5 นี้ปรับกลับมาที่อัตราแรกเริ่มของสัญญา 233 บาท โดยมีการปรับขึ้นการันตี 5% ทุกปี (ฐานเศรษฐกิจ) ดังนั้นขั้นต่ำต่อคนต่ำกว่าระดับ 371 บาทของการแก้ไขครั้งก่อน การจะเรียกว่า 'ลด' หรือไม่ขึ้นกับจุดเปรียบเทียบ",
+   "url": "https://www.thansettakij.com/economy/675483",
+   "check": "Compare the amended contract terms (minimum guarantee per passenger and revenue-share rate) in AOT's SET disclosure."
   },
   {
-   "en": "Claim: the Taiwan tech selloff is driven by the AI export-control probe. News reports list it as a key pressure alongside general AI-growth worries and TrendForce cutting its 2027 global AI server shipment growth forecast to nearly 30% from 36% (Kaohoon). No measured contribution of each factor is given.",
-   "th": "ข้ออ้าง: แรงขายหุ้นเทคไต้หวันเกิดจากปมตรวจสอบการควบคุมการส่งออก AI ข่าวระบุว่าเป็นปัจจัยกดดันสำคัญ ร่วมกับความกังวลการเติบโตของ AI และการที่ TrendForce ปรับลดคาดการณ์การเติบโตของยอดส่งมอบเซิร์ฟเวอร์ AI ทั่วโลกปี 2570 เหลือเกือบ 30% จาก 36% (ข่าวหุ้น) ไม่มีการวัดสัดส่วนของแต่ละปัจจัย",
-   "url": "https://www.kaohoon.com/news/887453",
-   "check": "Check official statements from Nvidia, Taiwan's Ministry of Economic Affairs or US authorities on the probe."
+   "en": "Claim: cancelling the contract would cost more than THB 80bn. These are estimates from AOT and the government side, and the figures differ: Thai PBS reports AOT's statement as more than THB 80,000m of lost revenue and more than THB 480,000m economic impact; Thansettakij quotes Paveena as more than THB 81,000m lost revenue, THB 80,000-86,000m damage, and THB 460,000m macro impact, with no new operator for at least 14 months; the deputy government spokeswoman cited THB 450,000-460,000m and more than 4,000 job losses.",
+   "th": "ข้ออ้าง: หากยกเลิกสัญญาจะเสียหายกว่า 80,000 ล้านบาท เป็นประมาณการจากฝั่ง AOT และรัฐบาล และตัวเลขต่างกัน: ไทยพีบีเอสรายงานคำชี้แจง AOT ว่าสูญเสียรายได้กว่า 80,000 ล้านบาท และกระทบเศรษฐกิจกว่า 480,000 ล้านบาท ฐานเศรษฐกิจอ้างนางสาวปวีณาว่าสูญเสียรายได้กว่า 81,000 ล้านบาท ความเสียหาย 80,000-86,000 ล้านบาท และผลกระทบเศรษฐกิจมหภาค 460,000 ล้านบาท โดยไม่มีผู้ให้บริการอย่างน้อย 14 เดือน รองโฆษกรัฐบาลอ้าง 450,000-460,000 ล้านบาท และตกงานกว่า 4,000 ตำแหน่ง",
+   "url": "https://www.thansettakij.com/economy/675483",
+   "check": "Find the two university study reports and see the assumptions behind each figure."
   },
   {
-   "en": "Claim: worries about AI demand are lasting. TrendForce's cut is a research forecast, and US tech kept falling on Monday (Nasdaq -1.49%; Nvidia -5.7%, Reuters), but the Fed decision on 9 Dec is still unknown.",
-   "th": "ข้ออ้าง: ความกังวลต่อความต้องการ AI จะยืดเยื้อ การปรับลดของ TrendForce เป็นประมาณการของบริษัทวิจัย และหุ้นเทคสหรัฐฯ ยังลดต่อวันจันทร์ (Nasdaq -1.49%; Nvidia -5.7% ตามรอยเตอร์) แต่ยังไม่ทราบผลประชุมเฟดวันที่ 9 ธ.ค.",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
-   "check": "Check the FOMC decision on 9 Dec and later AI server shipment data."
+   "en": "Claim: the PSC rise mainly hits foreign passengers. AOT says it applies only to international departing passengers, of whom 86% are foreign (Thai PBS). A Thai PBS interview quotes Deputy Transport Minister Siripong as saying the extra PSC is collected from inbound foreign passengers. The two descriptions of the passenger group do not match.",
+   "th": "ข้ออ้าง: การขึ้นค่า PSC กระทบชาวต่างชาติเป็นหลัก AOT ระบุว่ามีผลเฉพาะผู้โดยสารขาออกระหว่างประเทศ ซึ่งเป็นชาวต่างชาติ 86% (ไทยพีบีเอส) ขณะที่บทสัมภาษณ์ในไทยพีบีเอสอ้างนายสิริพงศ์ รมช.คมนาคม ว่าเป็นการเก็บจากผู้โดยสารขาเข้าจากต่างประเทศ คำอธิบายกลุ่มผู้โดยสารทั้งสองไม่ตรงกัน",
+   "url": "https://www.thaipbs.or.th/news/content/573930",
+   "check": "Check the Civil Aviation Board announcement on the PSC rate effective 20 Jun 2026."
   }
  ],
- "lesson": "When a foreign parent stock falls on a Thai holiday, the Thai share has not reacted yet; treat broker 'watch' calls as expectations, separate the reported price move from the story told about its cause, and wait for the Thai close before drawing a credit or market conclusion."
+ "lesson": "A company's clarification after a political debate is the company's own position: label loss estimates as estimates, note when sources quote different figures, and check contract terms or regulator notices before treating a claim about revenue as fact."
 }
