@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 07:40 (Bangkok, UTC+7)",
+ "updated": "2026-12-14 07:42 (Bangkok, UTC+7)",
  "company": "AOT",
  "story": "After the 8 Dec 2026 no-confidence debate on AOT's duty-free concession amendment and the PSC rise: did AOT cut its concession income, and would cancelling the contract really cost more than THB 80bn?",
  "story_th": "หลังการอภิปรายไม่ไว้วางใจวันที่ 8 ธ.ค. 69 เรื่องการแก้ไขสัญญาดิวตี้ฟรีของ AOT และการปรับขึ้นค่า PSC: AOT ลดรายได้จากสัมปทานหรือไม่ และหากยกเลิกสัญญาจะเสียหายกว่า 80,000 ล้านบาทจริงหรือ?",
@@ -21,6 +21,24 @@
    "th": "PSC: AOT ระบุว่าการปรับค่า PSC ขาออกระหว่างประเทศ ซึ่งมีผล 20 มิ.ย. 69 ได้รับอนุมัติจากคณะกรรมการการบินพลเรือน ตามหลัก Dual Till และแนวทาง ICAO หลังไม่ปรับมากว่า 19 ปี ส่วนค่าบริการผู้โดยสารภายในประเทศยังคง 130 บาทต่อคน (ไทยพีบีเอส คำชี้แจง AOT)",
    "url": "https://www.thaipbs.or.th/news/content/573946",
    "src": "Thai PBS (AOT statement)"
+  },
+  {
+   "en": "AOT's 8 Dec statement (Kaohoon) says cancelling the duty-free contract would lose over THB 80bn in revenue over the contract life and affect the economy by over THB 480bn, and that amending it keeps 11,000+ jobs. Verified as AOT's stated position and figures; the figures themselves are AOT's estimates.",
+   "th": "คำชี้แจง AOT เมื่อ 8 ธ.ค. (ข่าวหุ้น) ระบุว่าหากยกเลิกสัญญาดิวตี้ฟรีจะสูญเสียรายได้ตลอดอายุสัญญากว่า 80,000 ล้านบาท และกระทบเศรษฐกิจกว่า 480,000 ล้านบาท และการแก้สัญญารักษาการจ้างงานกว่า 11,000 อัตรา ยืนยันได้ว่าเป็นจุดยืนและตัวเลขที่ AOT แถลง แต่ตัวเลขเป็นประมาณการของ AOT",
+   "url": "https://www.kaohoon.com/news/887816",
+   "src": "Kaohoon (AOT statement)"
+  },
+  {
+   "en": "The State Enterprise Policy Office (SEPO) said on 8 Dec the duty-free contract is outside the PPP Act 2019, that the Ministry of Finance (over 70% shareholder) wrote to the AOT chairman asking the board to act in the interests of the state and shareholders, and that the ministry did not ignore the NACC recommendation (Prachachat).",
+   "th": "สคร. ชี้แจงเมื่อ 8 ธ.ค. ว่าสัญญาดิวตี้ฟรีอยู่นอก พ.ร.บ.ร่วมทุนฯ 2562 กระทรวงการคลัง (ผู้ถือหุ้นเกิน 70%) มีหนังสือถึงประธานบอร์ด AOT ให้พิจารณาประโยชน์ของรัฐและผู้ถือหุ้น และไม่ได้เพิกเฉยต่อข้อเสนอแนะของ ป.ป.ช. (ประชาชาติ)",
+   "url": "https://www.prachachat.net/finance/news-2108579",
+   "src": "Prachachat (SEPO statement)"
+  },
+  {
+   "en": "Market reaction: AOT closed Fri 11 Dec at THB 52.25, down THB 0.75 (-1.42%) on THB 2,339.19m turnover, the second most active stock, in a day when the whole SET fell 1.33% (HoonSmart). The page does not attribute AOT's fall to the concession dispute, so the link is not established.",
+   "th": "ปฏิกิริยาตลาด: AOT ปิดวันศุกร์ 11 ธ.ค. ที่ 52.25 บาท ลดลง 0.75 บาท (-1.42%) มูลค่าซื้อขาย 2,339.19 ล้านบาท มากเป็นอันดับ 2 ในวันที่ SET ทั้งตลาดลด 1.33% (HoonSmart) แหล่งข่าวไม่ได้ระบุว่าราคาที่ลดลงเกิดจากข้อพิพาทสัมปทาน จึงยังยืนยันความเชื่อมโยงไม่ได้",
+   "url": "https://hoonsmart.com/archives/453051",
+   "src": "HoonSmart (SET close)"
   }
  ],
  "unverified": [
