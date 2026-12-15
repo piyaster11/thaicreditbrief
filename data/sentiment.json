@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14 07:42 (Bangkok, UTC+7)",
+ "updated": "2026-12-15 07:46 (Bangkok, UTC+7)",
  "company": "AOT",
- "story": "After the 8 Dec 2026 no-confidence debate on AOT's duty-free concession amendment and the PSC rise: did AOT cut its concession income, and would cancelling the contract really cost more than THB 80bn?",
- "story_th": "หลังการอภิปรายไม่ไว้วางใจวันที่ 8 ธ.ค. 69 เรื่องการแก้ไขสัญญาดิวตี้ฟรีของ AOT และการปรับขึ้นค่า PSC: AOT ลดรายได้จากสัมปทานหรือไม่ และหากยกเลิกสัญญาจะเสียหายกว่า 80,000 ล้านบาทจริงหรือ?",
+ "story": "After the 8 Dec 2026 no-confidence debate on AOT's duty-free concession amendment: did the amendment cut AOT's concession income (opposition says minimum guarantees fell 30-47% and the state could lose THB 80bn), or does it restore the original terms as AOT says?",
+ "story_th": "หลังการอภิปรายไม่ไว้วางใจวันที่ 8 ธ.ค. 69 เรื่องการแก้ไขสัญญาดิวตี้ฟรีของ AOT: การแก้สัญญาลดรายได้ของ AOT หรือไม่ (ฝ่ายค้านระบุว่าผลตอบแทนขั้นต่ำลด 30-47% และรัฐอาจสูญ 80,000 ล้านบาท) หรือเป็นการกลับสู่เงื่อนไขเดิมตามที่ AOT ชี้แจง",
  "verified": [
   {
    "en": "AOT issued a clarification on 8 Dec 2026 saying some information presented in the no-confidence debate on the duty-free business and the PSC was incomplete and could affect its image and investor confidence (Thai PBS, reporting AOT's statement). Money & Banking (9 Dec) carries the same AOT statement.",
@@ -35,13 +35,19 @@
    "src": "Prachachat (SEPO statement)"
   },
   {
-   "en": "Market reaction: AOT closed Fri 11 Dec at THB 52.25, down THB 0.75 (-1.42%) on THB 2,339.19m turnover, the second most active stock, in a day when the whole SET fell 1.33% (HoonSmart). The page does not attribute AOT's fall to the concession dispute, so the link is not established.",
-   "th": "ปฏิกิริยาตลาด: AOT ปิดวันศุกร์ 11 ธ.ค. ที่ 52.25 บาท ลดลง 0.75 บาท (-1.42%) มูลค่าซื้อขาย 2,339.19 ล้านบาท มากเป็นอันดับ 2 ในวันที่ SET ทั้งตลาดลด 1.33% (HoonSmart) แหล่งข่าวไม่ได้ระบุว่าราคาที่ลดลงเกิดจากข้อพิพาทสัมปทาน จึงยังยืนยันความเชื่อมโยงไม่ได้",
-   "url": "https://hoonsmart.com/archives/453051",
-   "src": "HoonSmart (SET close)"
+   "en": "Market reaction: AOT closed Mon 14 Dec at THB 53.75, up THB 1.50 (+2.87%) on THB 2,221.65m turnover, the second most active stock, while SET rose 1.00% to 1,450.43 (Kaohoon). Kaohoon's wrap attributes the day's gains to electronics and tourism high-season buying, not to the concession dispute, so no link to the dispute is established.",
+   "th": "ปฏิกิริยาตลาด: AOT ปิดวันจันทร์ 14 ธ.ค. ที่ 53.75 บาท เพิ่มขึ้น 1.50 บาท (+2.87%) มูลค่าซื้อขาย 2,221.65 ล้านบาท มากเป็นอันดับ 2 ขณะที่ SET เพิ่ม 1.00% ปิด 1,450.43 (ข่าวหุ้น) บทสรุปของข่าวหุ้นให้เหตุผลการปรับขึ้นว่าเป็นแรงซื้อหุ้นอิเล็กทรอนิกส์และหุ้นท่องเที่ยวช่วงไฮซีซั่น ไม่ได้เชื่อมกับข้อพิพาทสัญญา จึงยังยืนยันความเชื่อมโยงไม่ได้",
+   "url": "https://www.kaohoon.com/summary/889072",
+   "src": "Kaohoon (market wrap)"
   }
  ],
  "unverified": [
+  {
+   "en": "Claim (opposition, MP Sirikanya, per SPRiNG 10 Dec): the 31 Mar 2026 amendments to 4 King Power contracts cut minimum compensation by 30-47%, extended the concession by 2 years, and lowered first-year minimum income from about THB 24,800m to about THB 11,700m a year (a THB 13,100m gap), implying about THB 80bn lost. SPRiNG itself notes this is the opposition's estimate and depends on contract details, assumptions and method. AOT's reply, per Thansettakij, is that it is not a cut but a return to the original THB 233 per passenger with a 5% annual rise. The two sides use different baselines.",
+   "th": "ข้ออ้าง (ฝ่ายค้าน ศิริกัญญา ตามสปริงนิวส์ 10 ธ.ค.): การแก้สัญญา 4 ฉบับของคิง เพาเวอร์ ที่ลงนามเมื่อ 31 มี.ค. 69 ลดค่าตอบแทนขั้นต่ำ 30-47% ขยายสัมปทาน 2 ปี และลดรายได้ขั้นต่ำปีแรกจากราว 24,800 ล้านบาทเหลือราว 11,700 ล้านบาทต่อปี (ต่างกัน 13,100 ล้านบาท) นัยว่ารัฐสูญราว 80,000 ล้านบาท สปริงนิวส์ระบุเองว่าเป็นการประเมินของฝ่ายค้านที่ต้องดูรายละเอียดสัญญา สมมติฐาน และวิธีคำนวณ ฝั่ง AOT ชี้แจง (ฐานเศรษฐกิจ) ว่าไม่ใช่การลด แต่กลับสู่อัตราแรกเริ่ม 233 บาทต่อคน พร้อมปรับขึ้น 5% ทุกปี สองฝ่ายใช้ฐานเปรียบเทียบต่างกัน",
+   "url": "https://www.springnews.co.th/news/866026",
+   "check": "Compare the 31 Mar 2026 amendment text and AOT's SET disclosures with the original 2019 bid terms to see which baseline applies."
+  },
   {
    "en": "Claim: AOT did not reduce its concession benefit. AOT president Paveena said the 4th amendment raised the minimum benefit from THB 233 to THB 371 per passenger and this 5th amendment returns it to the contract's original THB 233, with a guaranteed 5% rise each year (Thansettakij). So the minimum per passenger is lower than the 371 set in the previous amendment; whether that is a 'reduction' depends on the comparison point.",
    "th": "ข้ออ้าง: AOT ไม่ได้ลดผลประโยชน์ตอบแทน นางสาวปวีณา กรรมการผู้อำนวยการใหญ่ AOT กล่าวว่าการแก้ไขครั้งที่ 4 ปรับค่าผลประโยชน์ตอบแทนขั้นต่ำจาก 233 เป็น 371 บาทต่อคน และครั้งที่ 5 นี้ปรับกลับมาที่อัตราแรกเริ่มของสัญญา 233 บาท โดยมีการปรับขึ้นการันตี 5% ทุกปี (ฐานเศรษฐกิจ) ดังนั้นขั้นต่ำต่อคนต่ำกว่าระดับ 371 บาทของการแก้ไขครั้งก่อน การจะเรียกว่า 'ลด' หรือไม่ขึ้นกับจุดเปรียบเทียบ",
