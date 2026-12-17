@@ -1,53 +1,53 @@
 {
- "updated": "2026-12-16 07:38 (Bangkok, UTC+7)",
- "company": "CPALL / CRC (Thai retail) and fiscal policy",
- "story": "After the finance minister said on 14 Dec 2026 there is no need to raise VAT from 7% to 8.5% in FY2028: is the retail sector's purchasing-power risk really lower, or is the revenue gap simply unanswered?",
- "story_th": "หลัง รมว.คลังระบุเมื่อ 14 ธ.ค. 69 ว่าไม่จำเป็นต้องขึ้น VAT จาก 7% เป็น 8.5% ในปีงบประมาณ 2571: ความเสี่ยงด้านกำลังซื้อของกลุ่มค้าปลีกลดลงจริงหรือไม่ หรือยังไม่มีคำตอบเรื่องรายได้ที่หายไป",
+ "updated": "2026-12-17 07:42 (Bangkok, UTC+7)",
+ "company": "PTT / oil-sensitive sectors (airlines, tourism: AOT, MINT, CENTEL)",
+ "story": "Oil jumped about 3% on 16 Dec 2026 after a surprise US crude stock draw and tanker attacks near Iraq and Saudi Arabia: is a lasting supply shock starting, or a one-day spike?",
+ "story_th": "ราคาน้ำมันพุ่งราว 3% เมื่อ 16 ธ.ค. 69 หลังสต็อกน้ำมันดิบสหรัฐฯ ลดลงสวนคาด และมีเหตุโจมตีเรือบรรทุกน้ำมันใกล้อิรักและซาอุดีอาระเบีย: กำลังเริ่มเกิดภาวะอุปทานชะงักระยะยาว หรือเป็นเพียงการพุ่งขึ้นวันเดียว?",
  "verified": [
   {
-   "en": "The cabinet approved the FY2571-2574 Medium-Term Fiscal Framework on 15 Dec 2026. The finance minister said the base case does not require a VAT rise in FY2571 (2028) because net revenue in Oct-Nov 2026 was about THB 46bn above target, but the government may consider revenue-structure changes later if spending must rise (Kaohoon, quoting the minister).",
-   "th": "ครม.เห็นชอบแผนการคลังระยะปานกลาง ปีงบประมาณ 2571-2574 เมื่อ 15 ธ.ค. 69 รมว.คลังระบุว่ากรณีฐานไม่จำเป็นต้องขึ้น VAT ในปี 2571 เพราะรายได้สุทธิ ต.ค.-พ.ย. 69 สูงกว่าเป้าราว 46,000 ล้านบาท แต่อาจพิจารณาปรับโครงสร้างรายได้ในอนาคตหากต้องเพิ่มรายจ่าย (ข่าวหุ้น อ้างคำกล่าวของรัฐมนตรี)",
-   "url": "https://www.kaohoon.com/news/local/889402",
-   "src": "Kaohoon (finance minister statement)"
+   "en": "On Wed 16 Dec 2026 WTI (Jan) rose USD 2.26 (+2.97%) to USD 78.34/bbl and Brent (Feb) rose USD 3.01 (+3.62%) to USD 86.18/bbl (Infoquest).",
+   "url": "https://www.infoquest.co.th/2026/694317",
+   "src": "Infoquest (oil market report)",
+   "th": "วันพุธที่ 16 ธ.ค. 69 น้ำมัน WTI (ม.ค.) เพิ่มขึ้น 2.26 ดอลลาร์ (+2.97%) ปิด 78.34 ดอลลาร์/บาร์เรล และเบรนท์ (ก.พ.) เพิ่มขึ้น 3.01 ดอลลาร์ (+3.62%) ปิด 86.18 ดอลลาร์/บาร์เรล (อินโฟเควสท์)"
   },
   {
-   "en": "The plan's deficit path is 3.16% of GDP in FY2570, 3.02% in FY2571 and 2.70% in FY2572; public debt peaks at 67.74% of GDP against the 70% ceiling (Kaohoon). These are the government's projections in the approved plan.",
-   "th": "เส้นทางขาดดุลในแผนคือ 3.16% ของ GDP ปี 2570, 3.02% ปี 2571 และ 2.70% ปี 2572 หนี้สาธารณะสูงสุด 67.74% ของ GDP ภายใต้เพดาน 70% (ข่าวหุ้น) เป็นประมาณการของรัฐบาลในแผนที่ ครม.เห็นชอบ",
-   "url": "https://www.kaohoon.com/news/local/889402",
-   "src": "Kaohoon (cabinet-approved plan)"
+   "en": "EIA reported US crude stocks fell 2.1 million barrels to 422.5 million in the week to 11 Dec, against analyst expectations of an 860,000-barrel rise (Infoquest).",
+   "url": "https://www.infoquest.co.th/2026/694317",
+   "src": "Infoquest citing EIA",
+   "th": "EIA รายงานว่าสต็อกน้ำมันดิบสหรัฐฯ ลดลง 2.1 ล้านบาร์เรล เหลือ 422.5 ล้านบาร์เรล ในสัปดาห์สิ้นสุด 11 ธ.ค. ขณะที่นักวิเคราะห์คาดว่าจะเพิ่มขึ้น 860,000 บาร์เรล (อินโฟเควสท์ อ้าง EIA)"
   },
   {
-   "en": "Kasikorn Securities (KS) published a note on 15 Dec calling the no-VAT-rise signal a positive for Thai equities and for CPALL, CPAXT, CRC and BJC because it eases concern over purchasing power. Verified as KS's published view (Kaohoon); it is an opinion, not a forecast of earnings.",
-   "th": "บล.กสิกรไทย (KS) ออกบทวิเคราะห์ 15 ธ.ค. ระบุว่าสัญญาณไม่ขึ้น VAT เป็นบวกต่อหุ้นไทยและ CPALL, CPAXT, CRC, BJC เพราะคลายกังวลกำลังซื้อ ยืนยันได้ว่าเป็นมุมมองที่ KS เผยแพร่ (ข่าวหุ้น) แต่เป็นความเห็น ไม่ใช่ประมาณการกำไร",
-   "url": "https://www.kaohoon.com/news/local/889176",
-   "src": "Kaohoon (KS research note)"
+   "en": "Security and port officials said drones attacked two tankers transferring fuel near Basra, Iraq, one caught fire and crews of both were evacuated, and a third Iraqi crude tanker was reportedly attacked about 185 km from Basra; UKMTO reported a tanker attacked about 178 km east of Ras Al Khafji, Saudi Arabia, on Wednesday (Infoquest).",
+   "url": "https://www.infoquest.co.th/2026/694317",
+   "src": "Infoquest citing officials and UKMTO",
+   "th": "เจ้าหน้าที่ฝ่ายความมั่นคงและท่าเรือเปิดเผยว่า โดรนโจมตีเรือบรรทุกน้ำมัน 2 ลำที่กำลังขนถ่ายเชื้อเพลิงใกล้ท่าเรือบาสรา อิรัก เรือลำหนึ่งเกิดเพลิงไหม้ และต้องอพยพลูกเรือทั้งสองลำ และมีรายงานว่าเรือบรรทุกน้ำมันดิบของอิรักลำที่ 3 ถูกโจมตีห่างจากบาสราราว 185 กม. ส่วน UKMTO รายงานว่าเรือบรรทุกน้ำมันถูกโจมตีห่างจากราสอัลคาฟจี ซาอุดีอาระเบีย ไปทางตะวันออกราว 178 กม. ในวันพุธ (อินโฟเควสท์)"
   },
   {
-   "en": "Opposition MP Sirikanya Tansakun posted on 14 Dec that dropping the VAT rise is good news for the public but leaves a revenue gap she estimates at THB 100-140bn (MGR Online). Verified that she made this statement; the figures are her estimates.",
-   "th": "น.ส.ศิริกัญญา ตันสกุล รองหัวหน้าพรรคประชาชน โพสต์เมื่อ 14 ธ.ค. ว่าการไม่ขึ้น VAT เป็นข่าวดีของประชาชน แต่รายได้ที่หายไปประเมินราว 1.0-1.4 แสนล้านบาท (ผู้จัดการออนไลน์) ยืนยันได้ว่าเป็นคำกล่าวของเธอ ตัวเลขเป็นประมาณการของเธอ",
-   "url": "https://mgronline.com/politics/detail/9690000117955",
-   "src": "MGR Online (Facebook post report)"
+   "en": "Oil gave back some gains late in the session on worries about weak demand and oversupply; the IEA expects global supply to exceed demand by about 2.5 million b/d next year, down from a previous estimate of 3.8 million b/d (Infoquest).",
+   "url": "https://www.infoquest.co.th/2026/694317",
+   "src": "Infoquest citing IEA",
+   "th": "ราคาน้ำมันคืนกำไรบางส่วนช่วงท้ายตลาด จากความกังวลอุปสงค์ซบเซาและอุปทานล้นตลาด IEA คาดว่าอุปทานโลกจะสูงกว่าอุปสงค์ราว 2.5 ล้านบาร์เรล/วันในปีหน้า ลดลงจากที่เคยคาด 3.8 ล้านบาร์เรล/วัน (อินโฟเควสท์ อ้าง IEA)"
   }
  ],
  "unverified": [
   {
-   "en": "Claim: the VAT decision removes the purchasing-power risk for retailers. KS says it eases concern, but the minister's statement is conditional ('under normal circumstances' in Kaohoon's report; base case only) and no sales or earnings data for CPALL or CRC were opened.",
-   "th": "ข้ออ้าง: การไม่ขึ้น VAT ทำให้ความเสี่ยงด้านกำลังซื้อของผู้ค้าปลีกหมดไป KS ระบุว่าคลายกังวล แต่คำกล่าวของรัฐมนตรีมีเงื่อนไข (ภายใต้สถานการณ์ปกติ ตามรายงานข่าวหุ้น และเป็นกรณีฐาน) และยังไม่ได้เปิดข้อมูลยอดขายหรือกำไรของ CPALL หรือ CRC",
-   "url": "https://www.kaohoon.com/news/local/889176",
-   "check": "Check CPALL and CRC Q4/2026 results and same-store sales when published, and any later finance ministry revenue measures."
+   "en": "Claim (market interpretation): the tanker attacks mean Middle East supply will be disrupted. The report describes attacks on individual tankers and an IRGC statement about managing shipping in the Strait of Hormuz; it does not report any closure of the strait or measured loss of supply.",
+   "url": "https://www.infoquest.co.th/2026/694317",
+   "check": "Watch later oil settles, tanker-tracking and shipping reports, and official statements on Hormuz traffic over the next sessions.",
+   "th": "ข้ออ้าง (การตีความของตลาด): การโจมตีเรือบรรทุกน้ำมันหมายความว่าอุปทานตะวันออกกลางจะชะงัก รายงานกล่าวถึงการโจมตีเรือบางลำและคำแถลงของ IRGC เรื่องการบริหารเส้นทางเดินเรือในช่องแคบฮอร์มุซ แต่ไม่ได้รายงานว่าช่องแคบถูกปิดหรือมีการสูญเสียอุปทานที่วัดได้"
   },
   {
-   "en": "Claim: the revenue shortfall from not raising VAT is THB 100-140bn and must be met by more borrowing, spending cuts or other revenue. These are the opposition MP's figures; the cabinet plan opened here shows a deficit of 3.02% of GDP in FY2571, and the gap between the two sets of numbers was not reconciled.",
-   "th": "ข้ออ้าง: รายได้ที่หายไปจากการไม่ขึ้น VAT ราว 1.0-1.4 แสนล้านบาท ต้องชดเชยด้วยการกู้เพิ่ม ตัดรายจ่าย หรือหารายได้อื่น ตัวเลขเป็นของ ส.ส.ฝ่ายค้าน ขณะที่แผนที่ ครม.เห็นชอบแสดงขาดดุล 3.02% ของ GDP ปี 2571 และยังไม่ได้เทียบตัวเลขสองชุดให้ตรงกัน",
-   "url": "https://mgronline.com/politics/detail/9690000117955",
-   "check": "Compare the FY2571 budget framework (revenue, spending, borrowing) with the opposition's estimates once the budget bill is published."
+   "en": "Claim: higher oil is negative for all Thai corporates. Effects differ: fuel users such as airlines and logistics face higher costs, while upstream producers may benefit. No company-level data for PTT, AOT, MINT or CENTEL was opened in this check.",
+   "url": "https://www.infoquest.co.th/2026/694317",
+   "check": "Check jet fuel prices, airline fuel-hedging disclosures, and PTT/refining margin data in Q4/2026 results.",
+   "th": "ข้ออ้าง: น้ำมันแพงขึ้นเป็นผลลบต่อบริษัทไทยทุกราย ผลกระทบต่างกัน ผู้ใช้เชื้อเพลิงเช่นสายการบินและโลจิสติกส์มีต้นทุนสูงขึ้น ขณะที่ผู้ผลิตต้นน้ำอาจได้ประโยชน์ ยังไม่ได้เปิดข้อมูลระดับบริษัทของ PTT, AOT, MINT หรือ CENTEL ในการตรวจสอบนี้"
   },
   {
-   "en": "Claim: revenue will beat target by about THB 100bn in FY2570. The Kaohoon report quotes the finance minister's view ('น่าจะ', likely) and the 2-month overage of THB 46bn; KS cites a different overage of THB 30-36bn and a 3.2% deficit, so the reports differ.",
-   "th": "ข้ออ้าง: ปี 2570 จะจัดเก็บรายได้เกินเป้าราว 100,000 ล้านบาท ข่าวหุ้นอ้างความเห็นของ รมว.คลัง (น่าจะ) และยอดเกินเป้า 2 เดือนที่ 46,000 ล้านบาท ขณะที่ KS อ้างว่าเกินเป้า 30,000-36,000 ล้านบาท และขาดดุล 3.2% จึงมีตัวเลขไม่ตรงกัน",
-   "url": "https://www.kaohoon.com/news/local/889402",
-   "check": "Check monthly Fiscal Policy Office / Revenue Department collection reports for Oct-Dec 2026."
+   "en": "Claim on social media or in headlines: oil will keep rising. The same report notes late-session pressure from demand worries and the IEA surplus forecast, so the direction after one session is not established.",
+   "url": "https://www.infoquest.co.th/2026/694317",
+   "check": "Compare Brent and WTI closes over the following week with the 16 Dec levels.",
+   "th": "ข้ออ้างในโซเชียลหรือพาดหัว: ราคาน้ำมันจะขึ้นต่อ รายงานเดียวกันระบุแรงกดดันช่วงท้ายตลาดจากความกังวลอุปสงค์และคาดการณ์อุปทานล้นของ IEA ทิศทางหลังผ่านไปหนึ่งวันทำการจึงยังไม่ชัดเจน"
   }
  ],
- "lesson": "A minister's 'no VAT rise' is a base-case statement, not a guarantee: separate the government's projections from broker opinion and from opposition estimates, note where reports give different overage figures (THB 46bn vs 30-36bn), and check the budget numbers before treating a sector as de-risked."
+ "lesson": "Separate the verified price move and its reported causes from interpretations about lasting supply disruption: check whether later sessions hold the gains, and remember that an oil rise helps some borrowers and hurts others."
 }
