@@ -1,53 +1,59 @@
 {
- "updated": "2026-12-17 07:42 (Bangkok, UTC+7)",
- "company": "PTT / oil-sensitive sectors (airlines, tourism: AOT, MINT, CENTEL)",
- "story": "Oil jumped about 3% on 16 Dec 2026 after a surprise US crude stock draw and tanker attacks near Iraq and Saudi Arabia: is a lasting supply shock starting, or a one-day spike?",
- "story_th": "ราคาน้ำมันพุ่งราว 3% เมื่อ 16 ธ.ค. 69 หลังสต็อกน้ำมันดิบสหรัฐฯ ลดลงสวนคาด และมีเหตุโจมตีเรือบรรทุกน้ำมันใกล้อิรักและซาอุดีอาระเบีย: กำลังเริ่มเกิดภาวะอุปทานชะงักระยะยาว หรือเป็นเพียงการพุ่งขึ้นวันเดียว?",
+ "updated": "2026-12-18 07:47 (Bangkok, UTC+7)",
+ "company": "Oil-sensitive watchlist names (PTT; airlines/tourism: AOT, MINT, CENTEL)",
+ "story": "Oil rose about 4% for a second straight day on 17 Dec 2026 after reports that Iran escalated attacks on tankers in the Middle East: is this a sustained supply shock, or a risk premium that can fade?",
+ "story_th": "ราคาน้ำมันขึ้นราว 4% เป็นวันที่ 2 ติดต่อกันเมื่อ 17 ธ.ค. 69 หลังมีรายงานว่าอิหร่านยกระดับการโจมตีเรือบรรทุกน้ำมันในตะวันออกกลาง: นี่คือภาวะอุปทานชะงักที่ยืดเยื้อ หรือเป็นค่าความเสี่ยงที่อาจคลายลงได้?",
  "verified": [
   {
-   "en": "On Wed 16 Dec 2026 WTI (Jan) rose USD 2.26 (+2.97%) to USD 78.34/bbl and Brent (Feb) rose USD 3.01 (+3.62%) to USD 86.18/bbl (Infoquest).",
-   "url": "https://www.infoquest.co.th/2026/694317",
-   "src": "Infoquest (oil market report)",
-   "th": "วันพุธที่ 16 ธ.ค. 69 น้ำมัน WTI (ม.ค.) เพิ่มขึ้น 2.26 ดอลลาร์ (+2.97%) ปิด 78.34 ดอลลาร์/บาร์เรล และเบรนท์ (ก.พ.) เพิ่มขึ้น 3.01 ดอลลาร์ (+3.62%) ปิด 86.18 ดอลลาร์/บาร์เรล (อินโฟเควสท์)"
+   "en": "On Thu 17 Dec 2026 WTI (Jan) rose USD 3.17 (+4.05%) to USD 81.51/bbl and Brent (Feb) rose USD 3.48 (+4.04%) to USD 89.66/bbl, the second straight day of gains (Infoquest).",
+   "url": "https://www.infoquest.co.th/2026/694970",
+   "src": "Infoquest (oil market report, published 18 Dec 2026)",
+   "th": "วันพฤหัสฯ 17 ธ.ค. 69 น้ำมัน WTI (ม.ค.) เพิ่มขึ้น 3.17 ดอลลาร์ (+4.05%) ปิด 81.51 ดอลลาร์/บาร์เรล และเบรนท์ (ก.พ.) เพิ่มขึ้น 3.48 ดอลลาร์ (+4.04%) ปิด 89.66 ดอลลาร์/บาร์เรล เป็นการปรับขึ้นติดต่อกันวันที่ 2 (อินโฟเควสท์)"
   },
   {
-   "en": "EIA reported US crude stocks fell 2.1 million barrels to 422.5 million in the week to 11 Dec, against analyst expectations of an 860,000-barrel rise (Infoquest).",
-   "url": "https://www.infoquest.co.th/2026/694317",
-   "src": "Infoquest citing EIA",
-   "th": "EIA รายงานว่าสต็อกน้ำมันดิบสหรัฐฯ ลดลง 2.1 ล้านบาร์เรล เหลือ 422.5 ล้านบาร์เรล ในสัปดาห์สิ้นสุด 11 ธ.ค. ขณะที่นักวิเคราะห์คาดว่าจะเพิ่มขึ้น 860,000 บาร์เรล (อินโฟเควสท์ อ้าง EIA)"
+   "en": "UKMTO said on Thursday that Iran had attacked at least 8 tankers across the Middle East in the previous 24 hours, the most attacks on ships in a single day since the US-Iran war began in February (Infoquest citing UKMTO).",
+   "url": "https://www.infoquest.co.th/2026/694970",
+   "src": "Infoquest citing UKMTO",
+   "th": "UKMTO เปิดเผยในวันพฤหัสฯ ว่าอิหร่านโจมตีเรือบรรทุกน้ำมันอย่างน้อย 8 ลำทั่วตะวันออกกลางในช่วง 24 ชั่วโมงที่ผ่านมา ซึ่งเป็นการโจมตีเรือในวันเดียวจำนวนมากที่สุดนับตั้งแต่สงครามสหรัฐฯ-อิหร่านเริ่มขึ้นในเดือนก.พ. (อินโฟเควสท์ อ้าง UKMTO)"
   },
   {
-   "en": "Security and port officials said drones attacked two tankers transferring fuel near Basra, Iraq, one caught fire and crews of both were evacuated, and a third Iraqi crude tanker was reportedly attacked about 185 km from Basra; UKMTO reported a tanker attacked about 178 km east of Ras Al Khafji, Saudi Arabia, on Wednesday (Infoquest).",
-   "url": "https://www.infoquest.co.th/2026/694317",
-   "src": "Infoquest citing officials and UKMTO",
-   "th": "เจ้าหน้าที่ฝ่ายความมั่นคงและท่าเรือเปิดเผยว่า โดรนโจมตีเรือบรรทุกน้ำมัน 2 ลำที่กำลังขนถ่ายเชื้อเพลิงใกล้ท่าเรือบาสรา อิรัก เรือลำหนึ่งเกิดเพลิงไหม้ และต้องอพยพลูกเรือทั้งสองลำ และมีรายงานว่าเรือบรรทุกน้ำมันดิบของอิรักลำที่ 3 ถูกโจมตีห่างจากบาสราราว 185 กม. ส่วน UKMTO รายงานว่าเรือบรรทุกน้ำมันถูกโจมตีห่างจากราสอัลคาฟจี ซาอุดีอาระเบีย ไปทางตะวันออกราว 178 กม. ในวันพุธ (อินโฟเควสท์)"
+   "en": "The report recounts earlier incidents: drone attacks on 3 tankers near Fujairah, UAE, and on 2 tankers near Basra, Iraq, on Wed 16 Dec, and an IRGC statement that tankers exploded after hitting mines and that Iran is entering a new phase of managing shipping in the Strait of Hormuz (Infoquest).",
+   "url": "https://www.infoquest.co.th/2026/694970",
+   "src": "Infoquest citing officials and IRGC",
+   "th": "รายงานทบทวนเหตุการณ์ก่อนหน้า ได้แก่ โดรนโจมตีเรือบรรทุกน้ำมัน 3 ลำใกล้เมืองฟูไจราห์ สหรัฐอาหรับเอมิเรตส์ และเรือ 2 ลำใกล้ท่าเรือบาสรา อิรัก เมื่อวันพุธ 16 ธ.ค. และคำแถลงของ IRGC ว่าเรือบรรทุกน้ำมันระเบิดหลังชนทุ่นระเบิด และอิหร่านกำลังเข้าสู่ระยะใหม่ของการบริหารจัดการเส้นทางเดินเรือในช่องแคบฮอร์มุซ (อินโฟเควสท์)"
   },
   {
-   "en": "Oil gave back some gains late in the session on worries about weak demand and oversupply; the IEA expects global supply to exceed demand by about 2.5 million b/d next year, down from a previous estimate of 3.8 million b/d (Infoquest).",
-   "url": "https://www.infoquest.co.th/2026/694317",
-   "src": "Infoquest citing IEA",
-   "th": "ราคาน้ำมันคืนกำไรบางส่วนช่วงท้ายตลาด จากความกังวลอุปสงค์ซบเซาและอุปทานล้นตลาด IEA คาดว่าอุปทานโลกจะสูงกว่าอุปสงค์ราว 2.5 ล้านบาร์เรล/วันในปีหน้า ลดลงจากที่เคยคาด 3.8 ล้านบาร์เรล/วัน (อินโฟเควสท์ อ้าง IEA)"
+   "en": "A Kpler crude oil analyst said Iran is likely to escalate attacks on shipping in the Middle East because its oil-export revenue is falling after the US naval blockade (Infoquest citing Kpler).",
+   "url": "https://www.infoquest.co.th/2026/694970",
+   "src": "Infoquest citing Kpler",
+   "th": "นักวิเคราะห์ด้านตลาดน้ำมันดิบของ Kpler กล่าวว่า อิหร่านมีแนวโน้มยกระดับการโจมตีเรือขนส่งในตะวันออกกลาง เนื่องจากรายได้จากการส่งออกน้ำมันลดลงหลังสหรัฐฯ ใช้มาตรการปิดล้อมทางทะเล (อินโฟเควสท์ อ้าง Kpler)"
+  },
+  {
+   "en": "On 17 Dec the baht closed at 34.06 per USD, its weakest in 3 weeks; a Krungsri treasury executive cited higher global oil prices and US Treasury yields as factors firming the dollar (Infoquest).",
+   "url": "https://www.infoquest.co.th/2026/694944",
+   "src": "Infoquest (baht market report, 17 Dec 2026)",
+   "th": "วันที่ 17 ธ.ค. เงินบาทปิดที่ 34.06 บาทต่อดอลลาร์ อ่อนค่าสุดในรอบ 3 สัปดาห์ นักบริหารเงินจากธนาคารกรุงศรีอยุธยาอ้างราคาน้ำมันโลกและอัตราผลตอบแทนพันธบัตรสหรัฐฯ ที่ปรับสูงขึ้นเป็นปัจจัยที่ทำให้ดอลลาร์แข็งค่า (อินโฟเควสท์)"
   }
  ],
  "unverified": [
   {
-   "en": "Claim (market interpretation): the tanker attacks mean Middle East supply will be disrupted. The report describes attacks on individual tankers and an IRGC statement about managing shipping in the Strait of Hormuz; it does not report any closure of the strait or measured loss of supply.",
-   "url": "https://www.infoquest.co.th/2026/694317",
-   "check": "Watch later oil settles, tanker-tracking and shipping reports, and official statements on Hormuz traffic over the next sessions.",
-   "th": "ข้ออ้าง (การตีความของตลาด): การโจมตีเรือบรรทุกน้ำมันหมายความว่าอุปทานตะวันออกกลางจะชะงัก รายงานกล่าวถึงการโจมตีเรือบางลำและคำแถลงของ IRGC เรื่องการบริหารเส้นทางเดินเรือในช่องแคบฮอร์มุซ แต่ไม่ได้รายงานว่าช่องแคบถูกปิดหรือมีการสูญเสียอุปทานที่วัดได้"
+   "en": "Claim (market interpretation): the attacks mean Middle East oil supply is being disrupted for a sustained period. The report describes attacks on tankers and analysts' expectations of escalation; it does not report a closure of the Strait of Hormuz or a measured loss of supply.",
+   "url": "https://www.infoquest.co.th/2026/694970",
+   "check": "Watch later Brent and WTI settles, shipping and tanker-tracking reports, and official statements on Hormuz traffic over the next sessions.",
+   "th": "ข้ออ้าง (การตีความของตลาด): การโจมตีหมายความว่าอุปทานน้ำมันตะวันออกกลางกำลังชะงักเป็นเวลานาน รายงานกล่าวถึงการโจมตีเรือบรรทุกน้ำมันและมุมมองนักวิเคราะห์ว่าอาจมีการยกระดับ แต่ไม่ได้รายงานว่าช่องแคบฮอร์มุซถูกปิดหรือมีการสูญเสียอุปทานที่วัดได้"
   },
   {
-   "en": "Claim: higher oil is negative for all Thai corporates. Effects differ: fuel users such as airlines and logistics face higher costs, while upstream producers may benefit. No company-level data for PTT, AOT, MINT or CENTEL was opened in this check.",
-   "url": "https://www.infoquest.co.th/2026/694317",
+   "en": "Claim on social media or in headlines: oil will keep rising after two up days. Two sessions do not establish a trend, and the previous day's report noted demand and oversupply worries.",
+   "url": "https://www.infoquest.co.th/2026/694970",
+   "check": "Compare Brent and WTI closes over the following week with the 17 Dec levels (WTI 81.51, Brent 89.66).",
+   "th": "ข้ออ้างในโซเชียลหรือพาดหัว: ราคาน้ำมันจะขึ้นต่อหลังขึ้นมา 2 วัน การขึ้น 2 วันทำการยังไม่ยืนยันแนวโน้ม และรายงานของวันก่อนหน้ายังระบุความกังวลเรื่องอุปสงค์และอุปทานล้นตลาด"
+  },
+  {
+   "en": "Claim: higher oil is negative for all Thai corporates. Effects differ: fuel users such as airlines and logistics face higher costs, while upstream producers may benefit; a weaker baht can add to import costs. No company-level data for PTT, AOT, MINT or CENTEL was opened in this check.",
+   "url": "https://www.infoquest.co.th/2026/694944",
    "check": "Check jet fuel prices, airline fuel-hedging disclosures, and PTT/refining margin data in Q4/2026 results.",
-   "th": "ข้ออ้าง: น้ำมันแพงขึ้นเป็นผลลบต่อบริษัทไทยทุกราย ผลกระทบต่างกัน ผู้ใช้เชื้อเพลิงเช่นสายการบินและโลจิสติกส์มีต้นทุนสูงขึ้น ขณะที่ผู้ผลิตต้นน้ำอาจได้ประโยชน์ ยังไม่ได้เปิดข้อมูลระดับบริษัทของ PTT, AOT, MINT หรือ CENTEL ในการตรวจสอบนี้"
-  },
-  {
-   "en": "Claim on social media or in headlines: oil will keep rising. The same report notes late-session pressure from demand worries and the IEA surplus forecast, so the direction after one session is not established.",
-   "url": "https://www.infoquest.co.th/2026/694317",
-   "check": "Compare Brent and WTI closes over the following week with the 16 Dec levels.",
-   "th": "ข้ออ้างในโซเชียลหรือพาดหัว: ราคาน้ำมันจะขึ้นต่อ รายงานเดียวกันระบุแรงกดดันช่วงท้ายตลาดจากความกังวลอุปสงค์และคาดการณ์อุปทานล้นของ IEA ทิศทางหลังผ่านไปหนึ่งวันทำการจึงยังไม่ชัดเจน"
+   "th": "ข้ออ้าง: น้ำมันแพงขึ้นเป็นผลลบต่อบริษัทไทยทุกราย ผลกระทบต่างกัน ผู้ใช้เชื้อเพลิงเช่นสายการบินและโลจิสติกส์มีต้นทุนสูงขึ้น ขณะที่ผู้ผลิตต้นน้ำอาจได้ประโยชน์ และเงินบาทที่อ่อนค่าอาจเพิ่มต้นทุนนำเข้า ยังไม่ได้เปิดข้อมูลระดับบริษัทของ PTT, AOT, MINT หรือ CENTEL ในการตรวจสอบนี้"
   }
  ],
- "lesson": "Separate the verified price move and its reported causes from interpretations about lasting supply disruption: check whether later sessions hold the gains, and remember that an oil rise helps some borrowers and hurts others."
+ "lesson": "Separate the verified price moves and reported attacks from interpretations about a lasting supply shock: check whether later sessions hold the gains, and remember that an oil rise combined with a weaker baht affects fuel users and producers differently."
 }
