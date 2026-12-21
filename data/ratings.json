@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 07:47 (Bangkok, UTC+7)",
- "checked": "18 Dec 2026",
+ "updated": "2026-12-21 07:41 (Bangkok, UTC+7)",
+ "checked": "21 Dec 2026",
  "items": [
   {
    "sym": "CPN",
@@ -52,7 +52,7 @@
    "rating": "AA-",
    "outlook": "Stable",
    "date": "IR page checked 6 Nov 2026 (TRIS AA- Stable; Aug 2026 bond rating also AA-/Stable)",
-   "change": "n/a — no new TRIS action found in news pages opened; TRIS home page announcement list opened 18 Dec 2026 shows no new action on this name (checked 18 Dec 2026)",
+   "change": "n/a — no new TRIS action found in news pages opened; TRIS home page announcement list opened 21 Dec 2026 shows no new action on this name (checked 21 Dec 2026)",
    "flag": "none",
    "url": "https://investor.gulf.co.th/th/debenture/credit-ratings",
    "url2": null
@@ -63,7 +63,7 @@
    "rating": "A",
    "outlook": "Stable",
    "date": "4 Dec 2026",
-   "change": "Affirmed A / Stable (TRIS, 4 Dec 2026); new THB 20bn hybrid debenture rated BBB+ (replaces THB 15bn rated 4 Aug 2026); no change to corporate rating or outlook (re-confirmed on TRIS home page, 18 Dec 2026)",
+   "change": "Affirmed A / Stable (TRIS, 4 Dec 2026); new THB 20bn hybrid debenture rated BBB+ (replaces THB 15bn rated 4 Aug 2026); no change to corporate rating or outlook (re-confirmed on TRIS rating-news list, 21 Dec 2026)",
    "flag": "none",
    "url": "https://www.trisrating.com/api/rating-news",
    "url2": "https://www.prachachat.net/finance/news-2108332"
@@ -74,7 +74,7 @@
    "rating": "A+",
    "outlook": "Negative (from Stable)",
    "date": "25 Sep 2026",
-   "change": "Downgrade-risk watch: outlook Negative (from Stable, 25 Sep 2026); TRIS 4 Nov says US acquisition has no immediate rating impact; no new TRIS action found in news pages opened; TRIS home page announcement list opened 18 Dec 2026 shows no new action on this name (checked 18 Dec 2026)",
+   "change": "Downgrade-risk watch: outlook Negative (from Stable, 25 Sep 2026); TRIS 4 Nov says US acquisition has no immediate rating impact; no new TRIS action found in news pages opened; TRIS home page announcement list opened 21 Dec 2026 shows no new action on this name (checked 21 Dec 2026)",
    "flag": "down",
    "url": "https://hoonsmart.com/archives/440608",
    "url2": null
