@@ -1,59 +1,53 @@
 {
- "updated": "2026-12-24 07:46 (Bangkok, UTC+7)",
- "company": "BOT",
- "story": "The MPC held the policy rate at 1.00% on 23 Dec 2026 and is ready to adjust policy later: does that mean a rate hike is coming in 2027?",
- "story_th": "กนง. คงดอกเบี้ยนโยบายที่ 1.00% เมื่อ 23 ธ.ค. 69 และพร้อมปรับนโยบายในระยะข้างหน้า: แปลว่ากำลังจะขึ้นดอกเบี้ยในปี 2570 หรือไม่?",
+ "updated": "2026-12-25 07:39 (Bangkok, UTC+7)",
+ "company": "CPALL / CRC",
+ "story": "The Finance Ministry is designing a tax deduction similar to Shop Dee Mee Kuen for early 2027: does that mean the measure is approved and will lift CPALL and CRC?",
+ "story_th": "กระทรวงการคลังอยู่ระหว่างออกแบบมาตรการลดหย่อนภาษีคล้ายช้อปดีมีคืนสำหรับต้นปี 2570: แปลว่ามาตรการได้รับอนุมัติแล้ว และจะหนุน CPALL กับ CRC หรือไม่?",
  "verified": [
   {
-   "en": "The MPC voted unanimously on 23 Dec 2026 to maintain the policy rate at 1.00% (Bank of Thailand, Monetary Policy Committee's Decision 6/2026).",
-   "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261223-cFdhSu6i.html",
-   "src": "Bank of Thailand press release 49/2026",
-   "th": "กนง. มีมติเอกฉันท์เมื่อ 23 ธ.ค. 69 ให้คงอัตราดอกเบี้ยนโยบายที่ 1.00% (ธนาคารแห่งประเทศไทย ผลการประชุม กนง. ครั้งที่ 6/2569)"
+   "en": "On 24 Dec 2026, Deputy Prime Minister and Finance Minister Ekniti Nitithanprapas said the ministry was considering and designing a tax-deduction policy, similar to Shop Dee Mee Kuen, to encourage people to buy Thai goods, and that it might be proposed to the cabinet on 29 Dec 2026 (Kaohoon).",
+   "url": "https://www.kaohoon.com/news/local/891601",
+   "src": "Kaohoon, 24 Dec 2026, quoting the finance minister",
+   "th": "วันที่ 24 ธ.ค. 69 นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง กล่าวว่า ขณะนี้อยู่ระหว่างการพิจารณาออกแบบนโยบายลดหย่อนภาษีคล้ายช้อปดีมีคืน เพื่อสนับสนุนให้ประชาชนซื้อสินค้าไทย และอาจเสนอเข้า ครม. ได้ทันวันที่ 29 ธ.ค. 69 (ข่าวหุ้น)"
   },
   {
-   "en": "The MPC said it stands ready to adjust monetary policy if necessary, taking into account the economic and inflation outlook and the effects of keeping interest rates low for a prolonged period on macro-financial stability (Bank of Thailand).",
-   "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261223-cFdhSu6i.html",
-   "src": "Bank of Thailand press release 49/2026",
-   "th": "กนง. ระบุว่าพร้อมปรับนโยบายการเงินหากจำเป็นในระยะข้างหน้า โดยคำนึงถึงแนวโน้มเศรษฐกิจและเงินเฟ้อ รวมทั้งผลของการคงดอกเบี้ยต่ำเป็นเวลานานต่อเสถียรภาพเศรษฐกิจการเงิน (ธนาคารแห่งประเทศไทย)"
+   "en": "Kasikorn Securities said the ministry was designing a measure to stimulate purchasing power in early 2027, possibly similar to Easy E-Receipt, which had allowed a tax deduction of up to THB 50,000, and that the details and conditions had not been settled (Kaohoon, 24 Dec).",
+   "url": "https://www.kaohoon.com/news/local/891601",
+   "src": "Kaohoon, 24 Dec 2026, citing Kasikorn Securities",
+   "th": "บล.กสิกรไทย ระบุว่า กระทรวงการคลังอยู่ระหว่างออกแบบมาตรการกระตุ้นกำลังซื้อช่วงต้นปี 2570 ซึ่งอาจมีรูปแบบคล้าย Easy E-Receipt ที่เคยให้สิทธิลดหย่อนภาษีสูงสุด 50,000 บาท และรายละเอียดกับเงื่อนไขยังไม่ได้ข้อสรุป (ข่าวหุ้น 24 ธ.ค.)"
   },
   {
-   "en": "MPC secretary Don Nakornthab said the readiness to consider a policy change does not mean the rate direction has to be upward only, because the committee has not ruled out a cut if the economy faces a severe shock; he said current data do not clearly indicate that rates must be raised (Kaohoon, 23 Dec).",
-   "url": "https://www.kaohoon.com/news/local/891544",
-   "src": "Kaohoon, quoting the MPC secretary",
-   "th": "นายดอน นาครทรรพ เลขานุการ กนง. กล่าวว่า การเปิดทางพิจารณาปรับนโยบายการเงินไม่ได้หมายความว่าทิศทางดอกเบี้ยต้องเป็นขาขึ้นเพียงอย่างเดียว เพราะ กนง. ไม่ได้ปิดโอกาสลดดอกเบี้ยหากเศรษฐกิจเผชิญแรงกระแทกรุนแรง และข้อมูลปัจจุบันยังไม่ได้ชี้ชัดว่าต้องปรับขึ้นดอกเบี้ย (ข่าวหุ้น 23 ธ.ค.)"
+   "en": "Kasikorn Securities assessed the discussion as positive sentiment for retail and consumer stocks, including CPALL and CRC, from a possible recovery in domestic purchasing power in 1Q27 if the measure is approved (Kaohoon, 24 Dec).",
+   "url": "https://www.kaohoon.com/news/local/891601",
+   "src": "Kaohoon, 24 Dec 2026, citing Kasikorn Securities",
+   "th": "บล.กสิกรไทย ประเมินว่าประเด็นนี้เป็นปัจจัยเชิงบวกต่อหุ้นค้าปลีกและสินค้าอุปโภคบริโภค รวมถึง CPALL และ CRC จากโอกาสที่กำลังซื้อในประเทศจะฟื้นตัวในไตรมาส 1/70 หากมาตรการได้รับอนุมัติ (ข่าวหุ้น 24 ธ.ค.)"
   },
   {
-   "en": "The MPC projects Thai GDP growth of 2.5% in 2026, 2.4% in 2027 and 2.6% in 2028, and headline inflation of 2.0%, 1.3% and 0.9% in those years. It said SME loans continue to contract and that loan quality of SMEs and vulnerable households warrants close monitoring (Bank of Thailand).",
-   "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261223-cFdhSu6i.html",
-   "src": "Bank of Thailand press release 49/2026",
-   "th": "กนง. ประมาณการว่าเศรษฐกิจไทยขยายตัว 2.5% ในปี 2569, 2.4% ในปี 2570 และ 2.6% ในปี 2571 และเงินเฟ้อทั่วไปอยู่ที่ 2.0%, 1.3% และ 0.9% ในปีเดียวกัน พร้อมระบุว่าสินเชื่อ SME ยังหดตัว และต้องติดตามคุณภาพสินเชื่อของ SME และครัวเรือนกลุ่มเปราะบาง (ธนาคารแห่งประเทศไทย)"
-  },
-  {
-   "en": "The MPC secretary said a US Fed rate increase would not mean Thailand must raise rates immediately, because Thai policy gives more weight to domestic economic and inflation conditions, while also considering the baht and capital flows (Kaohoon, 23 Dec).",
-   "url": "https://www.kaohoon.com/news/local/891544",
-   "src": "Kaohoon, quoting the MPC secretary",
-   "th": "เลขานุการ กนง. กล่าวว่า หากเฟดขึ้นดอกเบี้ย ไม่ได้หมายความว่าไทยต้องขึ้นตามทันที เพราะนโยบายการเงินไทยให้น้ำหนักกับเศรษฐกิจและเงินเฟ้อในประเทศเป็นหลัก และต้องพิจารณาผลต่อค่าเงินบาทและกระแสเงินทุนประกอบด้วย (ข่าวหุ้น 23 ธ.ค.)"
+   "en": "Phillip Securities also said retailers could be supported by expectations of a Shop Dee Mee Kuen measure that might come in January 2027 (Infoquest, 24 Dec).",
+   "url": "https://www.ryt9.com/s/iq/12864970",
+   "src": "Infoquest, 24 Dec 2026, quoting Phillip Securities",
+   "th": "บล.ฟิลลิป (ประเทศไทย) ระบุว่ากลุ่มค้าปลีกมีลุ้นมาตรการช้อปดีมีคืนในเดือน ม.ค. 70 (อินโฟเควสท์ 24 ธ.ค.)"
   }
  ],
  "unverified": [
   {
-   "en": "Possible claim: the MPC has signalled a rate hike in 2027. The statement says the committee is ready to adjust policy if necessary, and the secretary said this does not mean the direction must be upward and that current data do not clearly indicate a hike.",
-   "url": "https://www.kaohoon.com/news/local/891544",
-   "check": "Read the MPC statement itself, and look for a later MPC decision or minutes before treating a possible adjustment as a planned hike.",
-   "th": "ข้ออ้างที่อาจพบ: กนง. ส่งสัญญาณขึ้นดอกเบี้ยในปี 2570 แต่แถลงการณ์ระบุว่าพร้อมปรับนโยบายหากจำเป็น และเลขานุการ กนง. กล่าวว่าไม่ได้หมายความว่าทิศทางต้องเป็นขาขึ้น และข้อมูลปัจจุบันยังไม่ชี้ชัดว่าต้องขึ้นดอกเบี้ย"
+   "en": "Possible claim: Shop Dee Mee Kuen has been approved for early 2027. The finance minister said the policy is still being designed and might be proposed to the cabinet on 29 Dec 2026, and Kasikorn Securities said the details and conditions are not settled.",
+   "url": "https://www.kaohoon.com/news/local/891601",
+   "check": "Look for a cabinet resolution or a Revenue Department announcement before treating the measure as approved.",
+   "th": "ข้ออ้างที่อาจพบ: มาตรการช้อปดีมีคืนได้รับอนุมัติสำหรับต้นปี 2570 แล้ว แต่รัฐมนตรีว่าการกระทรวงการคลังกล่าวว่ายังอยู่ระหว่างออกแบบ และอาจเสนอเข้า ครม. วันที่ 29 ธ.ค. 69 ส่วนบล.กสิกรไทยระบุว่ารายละเอียดและเงื่อนไขยังไม่ข้อสรุป"
   },
   {
-   "en": "Possible claim: holding the policy rate at 1.00% means borrowing costs and credit conditions are easy for all businesses. The MPC said overall credit growth picked up because of large corporate loans, while SME loans continue to contract and SME and vulnerable-household loan quality needs close monitoring.",
-   "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261223-cFdhSu6i.html",
-   "check": "Separate large-corporate credit growth from SME credit, and check borrower-level repayment data rather than the policy rate alone.",
-   "th": "ข้ออ้างที่อาจพบ: การคงดอกเบี้ยนโยบายที่ 1.00% แปลว่าต้นทุนการกู้และภาวะเครดิตผ่อนคลายสำหรับธุรกิจทุกกลุ่ม แต่ กนง. ระบุว่าสินเชื่อรวมขยายตัวจากสินเชื่อธุรกิจขนาดใหญ่ ขณะที่สินเชื่อ SME ยังหดตัว และคุณภาพสินเชื่อ SME กับครัวเรือนกลุ่มเปราะบางต้องติดตามอย่างใกล้ชิด"
+   "en": "Possible claim: the proposal will lift CPALL and CRC earnings and credit quality. Kasikorn Securities described it only as positive sentiment for retail stocks if the measure is approved, and did not report a change in company results or credit ratings.",
+   "url": "https://www.kaohoon.com/news/local/891601",
+   "check": "Separate broker sentiment from company sales, margins and rating actions, and wait for the final conditions and any later results.",
+   "th": "ข้ออ้างที่อาจพบ: ข้อเสนอจะหนุนกำไรและคุณภาพเครดิตของ CPALL และ CRC แต่บล.กสิกรไทยระบุเพียงว่าเป็นปัจจัยเชิงบวกต่อหุ้นค้าปลีกหากมาตรการได้รับอนุมัติ และไม่ได้รายงานการเปลี่ยนแปลงผลประกอบการหรืออันดับเครดิตของบริษัท"
   },
   {
-   "en": "Possible claim: a hold means Thai rates will follow the Fed. The MPC secretary said a Fed increase would not require Thailand to raise rates immediately.",
-   "url": "https://www.kaohoon.com/news/local/891544",
-   "check": "Compare later Thai and US policy decisions, and check the baht and capital-flow comments in the next MPC statement.",
-   "th": "ข้ออ้างที่อาจพบ: การคงดอกเบี้ยแปลว่าดอกเบี้ยไทยจะเดินตามเฟด แต่เลขานุการ กนง. กล่าวว่าการขึ้นดอกเบี้ยของเฟดไม่ได้ทำให้ไทยต้องขึ้นตามทันที"
+   "en": "Possible claim: the new measure will give the same THB 50,000 deduction as Easy E-Receipt. Kasikorn Securities said the design might be similar to that earlier scheme, not that the ceiling or conditions have been set.",
+   "url": "https://www.kaohoon.com/news/local/891601",
+   "check": "Read the final measure for the deduction ceiling, eligible goods and dates before using the old Easy E-Receipt limit.",
+   "th": "ข้ออ้างที่อาจพบ: มาตรการใหม่จะให้ลดหย่อน 50,000 บาทเท่ากับ Easy E-Receipt แต่บล.กสิกรไทยระบุว่าอาจมีรูปแบบคล้ายมาตรการเดิม ไม่ได้หมายความว่าเพดานหรือเงื่อนไขถูกกำหนดแล้ว"
   }
  ],
- "lesson": "A statement that the MPC is ready to adjust policy is not a commitment to hike; separate the policy rate from credit access, and check SME credit conditions rather than reading the hold as easy credit for every borrower."
+ "lesson": "A minister saying a tax measure is being designed is not an approval; separate possible cabinet timing and broker sentiment from confirmed support for retail cash flow or credit quality."
 }
