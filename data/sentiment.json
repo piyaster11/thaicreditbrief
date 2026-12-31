@@ -1,53 +1,53 @@
 {
- "updated": "2026-12-30 07:50 (Bangkok, UTC+7)",
+ "updated": "2026-12-31 07:44 (Bangkok, UTC+7)",
  "company": "THISA",
- "story": "Did the cabinet approve THISA on 29 Dec 2026, and is the THB 1 million tax-benefit ceiling already final?",
- "story_th": "ครม. อนุมัติมาตรการ THISA ในวันที่ 29 ธ.ค. 69 แล้วหรือไม่ และเพดานสิทธิประโยชน์ทางภาษี 1 ล้านบาทเป็นข้อสรุปสุดท้ายแล้วหรือยัง?",
+ "story": "Has the cabinet approved THISA, and is the combined tax-benefit ceiling already fixed at THB 1 million?",
+ "story_th": "ครม. อนุมัติมาตรการ THISA แล้วหรือยัง และเพดานสิทธิประโยชน์ทางภาษีรวม 1 ล้านบาทเป็นข้อสรุปที่กำหนดแล้วหรือยัง?",
  "verified": [
   {
-   "en": "On 28 Dec 2026, Fiscal Policy Office director and Finance Ministry spokesman วินิจ วิเศษสุวรรณภูมิ said the ministry would not submit THISA to the cabinet on 29 Dec 2026, because details and the transition from RMF were still being adjusted, and that it could be submitted at the earliest after New Year 2027 (Posttoday, 28 Dec).",
-   "url": "https://www.posttoday.com/business/753968",
-   "src": "Posttoday, 28 Dec 2026, quoting Fiscal Policy Office director วินิจ วิเศษสุวรรณภูมิ",
-   "th": "วันที่ 28 ธ.ค. 69 นายวินิจ วิเศษสุวรรณภูมิ ผู้อำนวยการสำนักงานเศรษฐกิจการคลัง ในฐานะโฆษกกระทรวงการคลัง เปิดเผยว่า กระทรวงการคลังจะยังไม่เสนอมาตรการ THISA ให้ ครม. พิจารณาในวันที่ 29 ธ.ค. 69 เพราะอยู่ระหว่างปรับรายละเอียดและเงื่อนไขการเปลี่ยนผ่านจาก RMF และคาดว่าจะเสนอได้เร็วสุดหลังปีใหม่ 2570 (โพสต์ทูเดย์ 28 ธ.ค.)"
+   "en": "A Bangkok Biz News article opened on 31 Dec 2026 quotes Deputy Prime Minister and Finance Minister เอกนิติ นิติทัณฑ์ประภาศ saying the Finance Ministry is preparing to propose THISA to the cabinet. The same article says the project is still at the stage of drafting the law so that it can be proposed to the cabinet.",
+   "url": "https://www.bangkokbiznews.com/economics/1266896",
+   "src": "Bangkok Biz News, quoting Finance Minister เอกนิติ นิติทัณฑ์ประภาศ",
+   "th": "บทความกรุงเทพธุรกิจที่เปิดดูเมื่อ 31 ธ.ค. 69 อ้างนายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง ว่ากระทรวงการคลังเตรียมเสนอ THISA เข้าสู่การพิจารณาของ ครม. และระบุว่าโครงการยังอยู่ระหว่างจัดทำร่างกฎหมายเพื่อเตรียมเสนอ ครม."
   },
   {
-   "en": "The same spokesman said the first THISA portion, for retirement saving, had been settled at THB 600,000, while the second portion might be raised to THB 400,000 from THB 200,000, which would make the combined ceiling THB 1,000,000. He said the final figure should wait for the cabinet (Posttoday; Bangkok Biz News).",
-   "url": "https://www.posttoday.com/business/753968",
-   "src": "Posttoday, 28 Dec 2026, and Bangkok Biz News",
-   "th": "โฆษกคนเดียวกันระบุว่าวงเงินส่วนแรกของ THISA เพื่อการออมวัยเกษียณสรุปแล้วที่ 600,000 บาท ขณะที่ส่วนหลังอาจปรับเพิ่มเป็น 400,000 บาท จากเดิม 200,000 บาท ซึ่งจะทำให้เพดานรวมเป็น 1,000,000 บาท และกล่าวว่าตัวเลขสุดท้ายให้รอความชัดเจนจาก ครม. (โพสต์ทูเดย์ และกรุงเทพธุรกิจ)"
-  },
-  {
-   "en": "Bangkok Biz News reported that the second portion was still under discussion to rise to THB 400,000, and that if it is raised the combined deduction and exemption ceiling could reach THB 1,000,000. It also said the old cap of no more than 30% of income would be replaced by a combined ceiling, and that investments from 1 Jan 2027 could still be counted for the tax year.",
-   "url": "https://www.bangkokbiznews.com/economics/1266609",
+   "en": "The same article says the withholding-tax exemption on dividends (15%) and interest (10%) for long-term THISA investment was increased to THB 400,000, and that the tax deduction for retirement-saving THISA was set at not less than THB 600,000. It also says the earlier income-share limits of 15% or 30% would be lifted.",
+   "url": "https://www.bangkokbiznews.com/economics/1266896",
    "src": "Bangkok Biz News",
-   "th": "กรุงเทพธุรกิจรายงานว่าวงเงินส่วนหลังยังอยู่ระหว่างหารือเพื่อปรับเพิ่มเป็น 400,000 บาท และหากปรับเพิ่ม เพดานลดหย่อนและยกเว้นภาษีรวมอาจขึ้นไปถึง 1,000,000 บาท รวมทั้งระบุว่าจะยกเลิกเพดานเดิมที่ไม่เกิน 30% ของรายได้ โดยใช้กรอบวงเงินรวมแทน และการลงทุนตั้งแต่วันที่ 1 ม.ค. 2570 ยังนับเป็นสิทธิของปีภาษีได้"
+   "th": "บทความเดียวกันระบุว่าวงเงินยกเว้นภาษีหัก ณ ที่จ่ายจากเงินปันผล (15%) และดอกเบี้ย (10%) สำหรับ THISA เพื่อการลงทุนระยะยาวเพิ่มขึ้นเป็น 400,000 บาท และสิทธิลดหย่อนของ THISA เพื่อการออมวัยเกษียณกำหนดไม่ต่ำกว่า 600,000 บาท รวมทั้งจะปลดล็อกเกณฑ์จำกัดสัดส่วนรายได้ที่เคยกำหนดไม่เกิน 15% หรือ 30%"
   },
   {
-   "en": "Bangkok Biz News, in its 29 Dec market close, said the THISA rules had not yet gone to the cabinet that day, while investors hoped the revised rules would add dividend-tax benefits and relax the 30% income ceiling.",
+   "en": "On 28 Dec 2026, Fiscal Policy Office director and Finance Ministry spokesman วินิจ วิเศษสุวรรณภูมิ said the ministry would not submit THISA to the cabinet on 29 Dec 2026, and that it could be submitted at the earliest after New Year 2027. He said the first portion had been settled at THB 600,000, while the second portion might rise to THB 400,000 from THB 200,000, and that the final figure should wait for the cabinet (Posttoday, 28 Dec).",
+   "url": "https://www.posttoday.com/business/753968",
+   "src": "Posttoday, 28 Dec 2026",
+   "th": "วันที่ 28 ธ.ค. 69 นายวินิจ วิเศษสุวรรณภูมิ ผู้อำนวยการสำนักงานเศรษฐกิจการคลัง ในฐานะโฆษกกระทรวงการคลัง เปิดเผยว่ากระทรวงการคลังจะยังไม่เสนอ THISA ให้ ครม. ในวันที่ 29 ธ.ค. 69 และคาดว่าจะเสนอได้เร็วสุดหลังปีใหม่ 2570 โดยส่วนแรกสรุปที่ 600,000 บาท ขณะที่ส่วนหลังอาจปรับเพิ่มเป็น 400,000 บาท จากเดิม 200,000 บาท และตัวเลขสุดท้ายให้รอ ครม. (โพสต์ทูเดย์ 28 ธ.ค.)"
+  },
+  {
+   "en": "Bangkok Biz News, in its 29 Dec 2026 market close, said the THISA rules had not yet gone to the cabinet that day.",
    "url": "https://www.bangkokbiznews.com/finance/stock/1266801",
    "src": "Bangkok Biz News, 29 Dec 2026",
-   "th": "กรุงเทพธุรกิจ ในข่าวปิดตลาดวันที่ 29 ธ.ค. ระบุว่าหลักเกณฑ์ THISA ยังไม่ได้เข้าสู่การพิจารณาของ ครม. ในวันนั้น ขณะที่นักลงทุนคาดหวังว่าหลักเกณฑ์ที่ปรับปรุงจะเพิ่มสิทธิประโยชน์ทางภาษีเกี่ยวกับเงินปันผล และปลดล็อกเพดาน 30% ของรายได้"
+   "th": "กรุงเทพธุรกิจ ในข่าวปิดตลาดวันที่ 29 ธ.ค. 69 ระบุว่าหลักเกณฑ์ THISA ยังไม่ได้เข้าสู่การพิจารณาของ ครม. ในวันนั้น"
   }
  ],
  "unverified": [
   {
-   "en": "Possible claim: the cabinet approved THISA on 29 Dec 2026. The Finance Ministry said beforehand that it would not submit THISA that day, and the 29 Dec market report said the rules had not yet gone to the cabinet.",
-   "url": "https://www.posttoday.com/business/753968",
+   "en": "Possible claim: the cabinet has already approved THISA. The opened Bangkok Biz News article says the ministry is preparing to propose THISA to the cabinet and that the draft law is still being prepared. The 29 Dec market report said the rules had not yet gone to the cabinet.",
+   "url": "https://www.bangkokbiznews.com/economics/1266896",
    "check": "Look for a cabinet resolution before treating THISA as approved.",
-   "th": "ข้ออ้างที่อาจพบ: ครม. อนุมัติ THISA เมื่อวันที่ 29 ธ.ค. 69 แล้ว แต่กระทรวงการคลังแจ้งก่อนหน้านั้นว่าจะยังไม่เสนอ THISA ในวันดังกล่าว และข่าวปิดตลาดวันที่ 29 ธ.ค. ระบุว่าหลักเกณฑ์ยังไม่ได้เข้าสู่การพิจารณาของ ครม."
+   "th": "ข้ออ้างที่อาจพบ: ครม. อนุมัติ THISA แล้ว แต่บทความกรุงเทพธุรกิจที่เปิดดูระบุว่ากระทรวงการคลังเตรียมเสนอ THISA เข้า ครม. และยังอยู่ระหว่างจัดทำร่างกฎหมาย ส่วนข่าวปิดตลาดวันที่ 29 ธ.ค. ระบุว่าหลักเกณฑ์ยังไม่ได้เข้าสู่การพิจารณาของ ครม."
   },
   {
-   "en": "Possible claim: the THB 1 million ceiling is already final. The reports say the first portion is settled at THB 600,000, while the second portion might rise to THB 400,000, and the spokesman said the final number should wait for the cabinet.",
-   "url": "https://www.bangkokbiznews.com/economics/1266609",
-   "check": "Separate the settled THB 600,000 portion from the still-discussed increase in the second portion.",
-   "th": "ข้ออ้างที่อาจพบ: เพดาน 1 ล้านบาทเป็นข้อสรุปสุดท้ายแล้ว แต่รายงานระบุว่าส่วนแรกสรุปที่ 600,000 บาท ขณะที่ส่วนหลังอาจปรับเพิ่มเป็น 400,000 บาท และโฆษกให้รอตัวเลขสุดท้ายจาก ครม."
+   "en": "Possible claim: the combined ceiling is already fixed at exactly THB 1 million. The newer article says the long-term portion is THB 400,000 and the retirement portion is not less than THB 600,000. The 28 Dec report said the second portion might rise to THB 400,000 and that the final figure should wait for the cabinet.",
+   "url": "https://www.bangkokbiznews.com/economics/1266896",
+   "check": "Treat 'not less than THB 600,000' as a floor, not as proof that a THB 1 million combined ceiling is final.",
+   "th": "ข้ออ้างที่อาจพบ: เพดานรวม 1 ล้านบาทเป็นข้อสรุปที่กำหนดแล้ว แต่บทความใหม่ระบุว่าส่วนลงทุนระยะยาวเป็น 400,000 บาท และส่วนเกษียณไม่ต่ำกว่า 600,000 บาท ส่วนรายงานวันที่ 28 ธ.ค. ระบุว่าส่วนหลังอาจปรับเพิ่มเป็น 400,000 บาท และให้รอตัวเลขสุดท้ายจาก ครม."
   },
   {
-   "en": "Possible claim: delaying the cabinet submission means investors cannot use THISA from 1 Jan 2027. Both reports say purchases can start on 1 Jan 2027 and still count for that tax year, even if the formal announcement comes early in the year.",
+   "en": "Possible claim: because the cabinet has not approved THISA, investments from 1 Jan 2027 cannot count. The 28 Dec Posttoday report said purchases could start on 1 Jan 2027 and still count for that tax year even if the formal announcement came early in the year.",
    "url": "https://www.posttoday.com/business/753968",
-   "check": "Check the start date separately from the date the cabinet considers the rules.",
-   "th": "ข้ออ้างที่อาจพบ: การเลื่อนเสนอ ครม. หมายความว่าผู้ลงทุนใช้สิทธิ THISA ตั้งแต่วันที่ 1 ม.ค. 2570 ไม่ได้ แต่ทั้งสองรายงานระบุว่าเริ่มซื้อได้ตั้งแต่วันที่ 1 ม.ค. 2570 และยังนับเป็นสิทธิของปีภาษีนั้นได้ แม้ประกาศอย่างเป็นทางการจะอยู่ในช่วงต้นปี"
+   "check": "Check the planned start date separately from whether the cabinet has approved the rules.",
+   "th": "ข้ออ้างที่อาจพบ: เมื่อ ครม. ยังไม่อนุมัติ THISA การลงทุนตั้งแต่วันที่ 1 ม.ค. 2570 จะนับไม่ได้ แต่รายงานโพสต์ทูเดย์วันที่ 28 ธ.ค. ระบุว่าเริ่มซื้อได้ตั้งแต่วันที่ 1 ม.ค. 2570 และยังนับเป็นสิทธิของปีภาษีนั้นได้ แม้ประกาศอย่างเป็นทางการจะอยู่ในช่วงต้นปี"
   }
  ],
- "lesson": "A market hope that THISA would be approved on 29 Dec 2026 is not the same as a cabinet decision. The opened reports say the proposal was postponed, the THB 1 million ceiling was not fully final, and the planned start date of 1 Jan 2027 was unchanged."
+ "lesson": "A statement that the Finance Ministry is preparing to propose THISA is not a cabinet approval. The opened article gives THB 400,000 for the long-term portion and not less than THB 600,000 for retirement saving, and says the draft law is still being prepared, so a fixed THB 1 million ceiling should not be treated as approved."
 }
